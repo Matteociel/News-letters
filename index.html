@@ -1534,6 +1534,22 @@ async function loadMarketData() {
     const cryptoCap = document.getElementById("crypto-market-cap");
     const cryptoCapStatus = document.getElementById("crypto-market-cap-status");
     const globalCrypto = data.crypto_global;
+    
+    // Affichage de la dominance Bitcoin
+    const btcDominance = document.getElementById("crypto-btc-dominance");
+
+    if (btcDominance) {
+      if (globalCrypto && globalCrypto.btc_dominance !== undefined) {
+        btcDominance.textContent =
+          Number(globalCrypto.btc_dominance).toLocaleString("fr-FR", {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2
+          }) + " %";
+      } else {
+        btcDominance.textContent = "Indisponible";
+      }
+    }
+
 
     if (cryptoCap && cryptoCapStatus) {
       if (globalCrypto && globalCrypto.total_market_cap_usd !== null) {
