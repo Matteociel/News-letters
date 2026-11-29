@@ -114,6 +114,23 @@ def main():
         "source": "Yahoo Finance",
         "markets": {}
     }
+    
+    try:
+        data["crypto_global"] = get_crypto_global_data()
+        print(
+            "Capitalisation crypto :",
+            data["crypto_global"]["total_market_cap_usd"]
+        )
+
+    except Exception as error:
+        data["crypto_global"] = {
+            "total_market_cap_usd": None,
+            "change_percent_24h": None,
+            "status": "error",
+            "message": str(error)
+        }
+        print("Erreur données crypto :", error)
+
 
     for name, symbol in MARKETS.items():
         try:
