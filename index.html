@@ -1546,6 +1546,32 @@ async function loadMarketData() {
     const cryptoCapStatus = document.getElementById("crypto-market-cap-status");
     const globalCrypto = data.crypto_global;
     
+// Affichage du Fear & Greed Index
+const fearGreed = document.getElementById("crypto-fear-greed");
+const fearGreedStatus = document.getElementById("crypto-fear-greed-status");
+
+if (fearGreed && fearGreedStatus) {
+  if (globalCrypto && globalCrypto.fear_greed_value !== null) {
+    const value = Number(globalCrypto.fear_greed_value);
+    const classification = globalCrypto.fear_greed_classification;
+
+    fearGreed.textContent = value + " / 100";
+    fearGreedStatus.textContent = classification;
+
+    fearGreedStatus.style.color =
+      value <= 24 ? "#ef4444" :
+      value <= 49 ? "#f97316" :
+      value <= 74 ? "#22c55e" :
+      "#16a34a";
+
+  } else {
+    fearGreed.textContent = "Indisponible";
+    fearGreedStatus.textContent = "Sentiment momentanément indisponible";
+    fearGreedStatus.style.color = "#94a3b8";
+  }
+}
+
+    
     // Affichage de la dominance Bitcoin
     const btcDominance = document.getElementById("crypto-btc-dominance");
 
