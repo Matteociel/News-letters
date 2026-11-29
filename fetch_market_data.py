@@ -106,6 +106,9 @@ def get_crypto_global_data():
         "btc_dominance": round(
             global_data["market_cap_percentage"]["btc"], 2
         ),
+        "total_volume_24h_usd": round(
+            global_data["total_volume"]["usd"], 2
+        ),
         "change_percent_24h": round(
             global_data["market_cap_change_percentage_24h_usd"], 2
         )
