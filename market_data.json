@@ -1,44 +1,44 @@
 {
-  "updated": "2026-11-29T13:33:52.371261+00:00",
+  "updated": "2026-11-29T13:43:34.112594+00:00",
   "source": "Yahoo Finance",
   "markets": {
     "bitcoin": {
-      "value": 59710.86,
+      "value": 59557.16,
       "previous_close": 59322.453,
-      "change": 388.407,
-      "change_percent": 0.65,
+      "change": 234.707,
+      "change_percent": 0.4,
       "status": "ok",
       "symbol": "BTC-USD"
     },
     "ethereum": {
-      "value": 1653.26,
+      "value": 1654.42,
       "previous_close": 1646.0043,
-      "change": 7.2557,
-      "change_percent": 0.44,
+      "change": 8.4157,
+      "change_percent": 0.51,
       "status": "ok",
       "symbol": "ETH-USD"
     },
     "solana": {
-      "value": 71.52,
+      "value": 71.49,
       "previous_close": 70.4584,
-      "change": 1.0616,
-      "change_percent": 1.51,
+      "change": 1.0316,
+      "change_percent": 1.46,
       "status": "ok",
       "symbol": "SOL-USD"
     },
     "chainlink": {
-      "value": 9.31,
+      "value": 9.268,
       "previous_close": 9.0381,
-      "change": 0.2719,
-      "change_percent": 3.01,
+      "change": 0.2299,
+      "change_percent": 2.54,
       "status": "ok",
       "symbol": "LINK-USD"
     },
     "bittensor": {
-      "value": 182.71,
+      "value": 182.62,
       "previous_close": 181.7493,
-      "change": 0.9607,
-      "change_percent": 0.53,
+      "change": 0.8707,
+      "change_percent": 0.48,
       "status": "ok",
       "symbol": "TAO22974-USD"
     },
@@ -98,5 +98,9 @@
       "status": "ok",
       "symbol": "EURUSD=X"
     }
+  },
+  "crypto_global": {
+    "total_market_cap_usd": 2039487732839.31,
+    "change_percent_24h": -3.5
   }
 }
