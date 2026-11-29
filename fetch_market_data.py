@@ -86,6 +86,7 @@ def get_market_data(symbol):
     }
 
 
+
 def get_crypto_global_data():
     url = "https://api.coingecko.com/api/v3/global"
 
@@ -99,6 +100,29 @@ def get_crypto_global_data():
 
     global_data = result["data"]
 
+    # Récupération du Fear & Greed Index
+    fear_greed_value = None
+    fear_greed_classification = "Indisponible"
+
+    try:
+        fear_url = "https://api.alternative.me/fng/?limit=1&format=json"
+
+        fear_request = urllib.request.Request(
+            fear_url,
+            headers={"User-Agent": "Mozilla/5.0"}
+        )
+
+        with urllib.request.urlopen(fear_request, timeout=20) as response:
+            fear_result = json.loads(response.read().decode("utf-8"))
+
+        fear_data = fear_result["data"][0]
+
+        fear_greed_value = int(fear_data["value"])
+        fear_greed_classification = fear_data["value_classification"]
+
+    except Exception as error:
+        print("Erreur Fear & Greed :", error)
+
     return {
         "total_market_cap_usd": round(
             global_data["total_market_cap"]["usd"], 2
@@ -111,8 +135,11 @@ def get_crypto_global_data():
         ),
         "change_percent_24h": round(
             global_data["market_cap_change_percentage_24h_usd"], 2
-        )
+        ),
+        "fear_greed_value": fear_greed_value,
+        "fear_greed_classification": fear_greed_classification
     }
+
 
 def main():
     data = {
