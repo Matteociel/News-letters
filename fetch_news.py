@@ -33,8 +33,8 @@ FEEDS = [
         "url": "https://ec.europa.eu/eurostat/cache/RSS/rss_estat_news.xml",
         "source": "Eurostat",
         "region": "Europe"
-    }
-    
+    },
+
     {
         "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
         "source": "CoinDesk",
