@@ -1526,6 +1526,38 @@ async function loadMarketData() {
 
     const data = await response.json();
     const markets = data.markets;
+    
+    // Affichage de la capitalisation totale du marché crypto
+    const cryptoCap = document.getElementById("crypto-market-cap");
+    const cryptoCapStatus = document.getElementById("crypto-market-cap-status");
+    const globalCrypto = data.crypto_global;
+
+    if (cryptoCap && cryptoCapStatus) {
+      if (globalCrypto && globalCrypto.total_market_cap_usd !== null) {
+        cryptoCap.textContent =
+          "$" + (globalCrypto.total_market_cap_usd / 1e12).toLocaleString("fr-FR", {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2
+          }) + " T$";
+
+        const variation = globalCrypto.change_percent_24h;
+        const signe = variation > 0 ? "+" : "";
+        const fleche = variation > 0 ? "▲" : variation < 0 ? "▼" : "●";
+
+        cryptoCapStatus.textContent =
+          fleche + " " + signe + variation.toLocaleString("fr-FR") +
+          " % sur 24 h";
+
+        cryptoCapStatus.style.color =
+          variation > 0 ? "#22c55e" :
+          variation < 0 ? "#ef4444" : "#94a3b8";
+
+      } else {
+        cryptoCap.textContent = "Indisponible";
+        cryptoCapStatus.textContent = "Données momentanément indisponibles";
+      }
+    }
+
 
  
 
