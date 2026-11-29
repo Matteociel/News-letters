@@ -86,6 +86,28 @@ def get_market_data(symbol):
     }
 
 
+def get_crypto_global_data():
+    url = "https://api.coingecko.com/api/v3/global"
+
+    request = urllib.request.Request(
+        url,
+        headers={"User-Agent": "Mozilla/5.0"}
+    )
+
+    with urllib.request.urlopen(request, timeout=20) as response:
+        result = json.loads(response.read().decode("utf-8"))
+
+    global_data = result["data"]
+
+    return {
+        "total_market_cap_usd": round(
+            global_data["total_market_cap"]["usd"], 2
+        ),
+        "change_percent_24h": round(
+            global_data["market_cap_change_percentage_24h_usd"], 2
+        )
+    }
+
 def main():
     data = {
         "updated": datetime.now(timezone.utc).isoformat(),
