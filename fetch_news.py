@@ -34,6 +34,23 @@ FEEDS = [
         "source": "Eurostat",
         "region": "Europe"
     }
+    
+    {
+        "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+        "source": "CoinDesk",
+        "region": "Crypto"
+    },
+    {
+        "url": "https://cointelegraph.com/rss",
+        "source": "Cointelegraph",
+        "region": "Crypto"
+    },
+    {
+        "url": "https://www.theblock.co/rss.xml",
+        "source": "The Block",
+        "region": "Crypto"
+    }
+
 ]
 
 NAMESPACES = {
