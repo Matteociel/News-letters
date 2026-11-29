@@ -1552,6 +1552,22 @@ async function loadMarketData() {
       } else {
         btcDominance.textContent = "Indisponible";
       }
+      
+    // Affichage du volume crypto sur 24 heures
+    const cryptoVolume = document.getElementById("crypto-volume");
+
+    if (cryptoVolume) {
+      if (globalCrypto && globalCrypto.total_volume_24h_usd !== null) {
+        cryptoVolume.textContent =
+          "$" + (globalCrypto.total_volume_24h_usd / 1e9).toLocaleString("fr-FR", {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2
+          }) + " Md $";
+      } else {
+        cryptoVolume.textContent = "Indisponible";
+      }
+    }
+
     }
 
 
