@@ -1,7 +1,207 @@
 {
-  "updated": "2026-12-02T18:45:13.572486+00:00",
+  "updated": "2026-12-03T08:05:40.437125+00:00",
   "count": 111,
   "articles": [
+    {
+      "title": "The U.S. just issued an AI security warning that could put bitcoin’s math to the test",
+      "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-03T07:28:07+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/acf831401ea851c7551eb13183b3f53d9be886a8-7146x4766.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
+      "url": "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-03T06:54:20+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2306499269-594x594-1-e1796280025144.jpg"
+    },
+    {
+      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+      "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-03T06:46:21+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/1b635498f6e49c55c2a6cd6ec8c6308015419084-799x533.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-03T06:00:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
+      "url": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-03T05:46:06+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8X6ZWC8GA8E88A2N5BYBEGF/hi-us-crypto-regulation-is-pushing-its-way-to-clarity-act-3.jpg"
+    },
+    {
+      "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-03T05:45:09+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/7466ff63da4d649311766dcea617416522c0d5af-2183x1077.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-03T05:40:00+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2281448316.jpg"
+    },
+    {
+      "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+      "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-03T05:14:43+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/65bd684b67415bb4f57438bede69bae09f26621d-5031x3354.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
+      "url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-03T04:32:15+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/ade19978cc441c7713e77ac5772f01d8d72b30e0-1200x675.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Cash is getting tight again and the Dollar Index is rallying",
+      "url": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-03T03:30:30+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/0469313dfda8d51565fcec0eeb87746d4b45ae47-2400x1350.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "California becomes 14th state to sue Kalshi over sports contracts",
+      "url": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-03T01:41:54+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg"
+    },
+    {
+      "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+      "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-02T23:19:29+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8WGK9ZTC311ETKGTX3HQW70/bayc.jpg"
+    },
+    {
+      "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+      "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-02T22:04:48+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W8JBJVTSWG3SCYNATYSQGG/hi-bitcoin-copying-2022-almost-perfectly.png"
+    },
+    {
+      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+      "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-02T21:46:10+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8WA9XQSG19QZDF2YMWXRE3N/hi-the-quantum-gap-why-bitcoin-and-ethereum-are-taking-opposite-paths-on-security.jpg"
+    },
+    {
+      "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-02T21:42:20+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2257677415.jpg"
+    },
+    {
+      "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+      "url": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-02T21:33:40+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W189KV8Z6QKGD15QGXGM1M/hi-the-most-famous-financial-pyramids-in-the-crypto-world-1.png"
+    },
+    {
+      "title": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-02T20:58:16+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2290505696-scaled.jpg"
+    },
+    {
+      "title": "Why Coinbase took its stablecoin rewards case to the Fed",
+      "url": "https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-02T20:18:37+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8VEPWQSVTX3SBTKGWZN8Y63/bank-building-hall-entrance-door-fed-1.jpg"
+    },
+    {
+      "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-02T19:55:30+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2281093568-scaled.jpg"
+    },
+    {
+      "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
+      "url": "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-02T19:54:42+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8W03WP8ZZ7T4N79CVDTM84R/hi-ipfs-explained-metaplanet.jpg"
+    },
+    {
+      "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+      "url": "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-02T19:48:01+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/38aee79cab59a25bddb2ecd5cdc315881254baff-3024x2113.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+      "url": "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-02T19:41:58+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/86e4ab3a20491d0b4dc0d92bf9ae58fa82607a1b-5000x3333.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak",
+      "url": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-02T19:37:24+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1339662679.jpg"
+    },
+    {
+      "title": "South Korean parliament passes bill delaying crypto tax until 2029",
+      "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-02T19:13:27+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5WCFCMYFBV1HM5DA9T73R6P/hi-south-korea-virtual-currency-taxes-explained-basic-knowledge-for-beginners-including-calculation-methods-1.jpg"
+    },
+    {
+      "title": "Telegram adds Gram staking and AI agent, backs TON prediction market in ‘new era’ overhaul",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-02-telegram-adds-gram-staking-backs-ton-prediction-market-new-era-overhaul-449524",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-02T19:10:50+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-489468026-scaled.jpg"
+    },
     {
       "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
       "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
@@ -153,14 +353,6 @@
       "region": "Crypto",
       "date": "2026-12-02T14:00:00+00:00",
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/03e06f94b8c80f1835d1347c34edababff4e7bb8-2790x1540.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-02T13:50:25+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
       "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
@@ -387,22 +579,6 @@
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/d0bcf869b837ccf2ce4f7e52ad56475b891e395d-1508x848.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
-      "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-      "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-02T04:39:13+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/b870a99b3666942b2ac0a5c20219248585e42b45-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
-      "url": "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-02T02:19:17+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/Screenshot-195-1.png"
-    },
-    {
       "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
       "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -427,14 +603,6 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8SSJN3M09RG3S8SJ9YWDDNX/hi-what-is-the-genius-act-how-it-could-reshape-us-stablecoin-regulation-1.jpg"
     },
     {
-      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-      "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-01T22:21:42+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/e6a479e8a6bf55e1ed95d1bcac3dfdd338fcd666-1159x805.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
       "title": "Binance admits delay in firing executive over suspicious transfers",
       "url": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -451,14 +619,6 @@
       "image": "https://www.federalreserve.gov/images/social-media/social-default-image-twitter.jpg"
     },
     {
-      "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
-      "url": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-01T20:32:43+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2291186101-594x594-1.jpg"
-    },
-    {
       "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
       "url": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -467,28 +627,12 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2TJB7047S01XKJY4FWVJGEK/judge-hammer-regulation-cftc-2.jpg"
     },
     {
-      "title": "Coinbase, Bitget and more react to Anthropic’s quantum research, urge crypto industry to keep testing cryptographic defenses",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-01T19:38:00+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2207685673-scaled.jpg"
-    },
-    {
       "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
       "url": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "region": "Crypto",
       "date": "2026-12-01T19:26:48+00:00",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg"
-    },
-    {
-      "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
-      "url": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-01T18:50:01+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-865708362-scaled.jpg"
     },
     {
       "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
@@ -507,70 +651,6 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8S4E6PQ91MFC9QYB3Q6BPXP/oil-bitcoin-petrol-2-960x640-960x640-960x640.webp"
     },
     {
-      "title": "52 Week Lows; Last Bidder Standing",
-      "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-01T16:54:44+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/PERSON-Article-cover-image-Free-metaphor-choice_Output_01_2026-12-01_16-39-48.png"
-    },
-    {
-      "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-      "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-01T16:50:53+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/e2f5cb0c0f6d5f289b42230f0ca14cd77e71f0a3-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
-      "url": "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-01T16:45:47+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2229944307-scaled.jpg"
-    },
-    {
-      "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
-      "url": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-01T16:29:19+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-77333679.jpg"
-    },
-    {
-      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
-      "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-01T16:17:59+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/13bb2e98aa4550691b1f57fcf2e438257d58cfe6-6000x3375.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Nvidia’s Huang pushes back on China spy concerns ahead of closed-door Congress meeting",
-      "url": "https://www.coindesk.com/policy/2026/12/01/nvidia-s-huang-pushes-back-on-china-spy-concerns-ahead-of-closed-door-congress-meeting",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-01T15:38:03+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/a6f1ad6c9dfeeeeae1426f948258539df4c3c302-7877x5254.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-      "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-01T15:06:18+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/b17635bfebac96c999445b026ee1dbf672247028-1918x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-      "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-01T14:05:47+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/140ea4eedef22aa3b252e5407e6a61d4334a9493-1030x579.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
       "title": "ECB digital euro initiative draws interest from 130 institutions",
       "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -579,92 +659,12 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RX59XNMEVDFTDNN86610AJ/regulations-eu-europe-stablecoin.jpg"
     },
     {
-      "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
-      "url": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-01T13:30:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6QG003R8ZCE5QP9PXM52EXH/cryptography.jpg"
-    },
-    {
-      "title": "Judge backs six-week deadline to return crypto from Binance hack",
-      "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-01T13:05:43+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RQZN0JFPSDZZKYSQQMDZ5Y/hi-what-is-a-binance-standard-an-overview-1.jpg"
-    },
-    {
-      "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-      "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-01T13:00:00+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/408ed3165110133c7bac2891f74e905457686895-7352x5453.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
-      "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-01T12:47:02+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RPS2HQVFFQGMKQ7DDKGY7C/russia-bitcoin-1.jpg"
-    },
-    {
-      "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
-      "url": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-01T11:51:15+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RH1MJFYQHTHE7JE2GT9V5T/hi-opvault-explained-how-it-could-enhance-bitcoin-security.jpg"
-    },
-    {
-      "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
-      "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-01T10:40:06+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RGH00KX7X9BMZ6WNKKP3QQ/article-covers-152014-bitcoin-price-2-month-highs-soft-landing-precede-sub-60k-dip-960x640.webp"
-    },
-    {
-      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
-      "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-01T09:49:59+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8RDHY9PBFVHEQX53A0F3SBP/robber-thief-hacker-dollar-2021.jpg"
-    },
-    {
       "title": "Piero Cipollone: Interview with The Banker",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
       "source": "Banque centrale européenne",
       "region": "Europe",
       "date": "2026-12-01T09:00:00+01:00",
       "image": "https://www.ecb.europa.eu/press/inter/shared/img/socialmedia/social-default.jpg?58a9573de993c82d3c9e0b84d422b52a"
-    },
-    {
-      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
-      "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-01T08:49:40+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8R7Y5ZD9RP8333SM9FACCPR/11111111-1.png"
-    },
-    {
-      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
-      "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-01T08:25:07+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8R8K4XP1F4FFW955Z91MH4F/trump-in-washington.jpg"
-    },
-    {
-      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-      "url": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-01T04:30:35+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M341PM2NEVWDHH81XGPNVJZ5/purse-key-keyboard-sponsor3-1.jpg"
     },
     {
       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",

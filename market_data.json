@@ -1,60 +1,60 @@
 {
-  "updated": "2026-12-02T18:45:14.800354+00:00",
+  "updated": "2026-12-03T08:05:43.080405+00:00",
   "source": "Yahoo Finance",
   "markets": {
     "bitcoin": {
-      "value": 59403.04,
-      "previous_close": 59632.45,
-      "change": -229.41,
-      "change_percent": -0.38,
+      "value": 56131.13,
+      "previous_close": 58868.29,
+      "change": -2737.16,
+      "change_percent": -4.65,
       "status": "ok",
       "symbol": "BTC-USD"
     },
     "ethereum": {
-      "value": 1664.53,
-      "previous_close": 1661.9844,
-      "change": 2.5456,
-      "change_percent": 0.15,
+      "value": 1577.4,
+      "previous_close": 1645.0404,
+      "change": -67.6404,
+      "change_percent": -4.11,
       "status": "ok",
       "symbol": "ETH-USD"
     },
     "solana": {
-      "value": 71.81,
-      "previous_close": 72.4127,
-      "change": -0.6027,
-      "change_percent": -0.83,
+      "value": 66.84,
+      "previous_close": 70.4423,
+      "change": -3.6023,
+      "change_percent": -5.11,
       "status": "ok",
       "symbol": "SOL-USD"
     },
     "chainlink": {
-      "value": 8.936,
-      "previous_close": 8.9035,
-      "change": 0.0325,
-      "change_percent": 0.37,
+      "value": 8.567,
+      "previous_close": 8.8353,
+      "change": -0.2683,
+      "change_percent": -3.04,
       "status": "ok",
       "symbol": "LINK-USD"
     },
     "bittensor": {
-      "value": 183.08,
-      "previous_close": 181.6211,
-      "change": 1.4589,
-      "change_percent": 0.8,
+      "value": 172.53,
+      "previous_close": 181.4883,
+      "change": -8.9583,
+      "change_percent": -4.94,
       "status": "ok",
       "symbol": "TAO22974-USD"
     },
     "sp500": {
-      "value": 7413.22,
+      "value": 7401.26,
       "previous_close": 7404.2,
-      "change": 9.02,
-      "change_percent": 0.12,
+      "change": -2.94,
+      "change_percent": -0.04,
       "status": "ok",
       "symbol": "^GSPC"
     },
     "nasdaq": {
-      "value": 24724.244,
+      "value": 24689.012,
       "previous_close": 24800.047,
-      "change": -75.803,
-      "change_percent": -0.31,
+      "change": -111.035,
+      "change_percent": -0.45,
       "status": "ok",
       "symbol": "^IXIC"
     },
@@ -67,44 +67,44 @@
       "symbol": "^FCHI"
     },
     "gold": {
-      "value": 3682.2,
-      "previous_close": 3627.7,
-      "change": 54.5,
-      "change_percent": 1.5,
+      "value": 3685.4,
+      "previous_close": 3679.5,
+      "change": 5.9,
+      "change_percent": 0.16,
       "status": "ok",
       "symbol": "GC=F"
     },
     "silver": {
-      "value": 44.775,
-      "previous_close": 43.273,
-      "change": 1.502,
-      "change_percent": 3.47,
+      "value": 45.75,
+      "previous_close": 44.725,
+      "change": 1.025,
+      "change_percent": 2.29,
       "status": "ok",
       "symbol": "SI=F"
     },
     "oil": {
-      "value": 86.71,
-      "previous_close": 86.41,
-      "change": 0.3,
-      "change_percent": 0.35,
+      "value": 86.87,
+      "previous_close": 86.99,
+      "change": -0.12,
+      "change_percent": -0.14,
       "status": "ok",
       "symbol": "CL=F"
     },
     "eurusd": {
-      "value": 1.0844,
-      "previous_close": 1.086,
-      "change": -0.0016,
-      "change_percent": -0.15,
+      "value": 1.0817,
+      "previous_close": 1.0844,
+      "change": -0.0027,
+      "change_percent": -0.25,
       "status": "ok",
       "symbol": "EURUSD=X"
     }
   },
   "crypto_global": {
-    "total_market_cap_usd": 2072568618591.29,
-    "btc_dominance": 57.6,
-    "total_volume_24h_usd": 60453860441.59,
-    "change_percent_24h": -4.03,
-    "fear_greed_value": 12,
+    "total_market_cap_usd": 1980618931677.59,
+    "btc_dominance": 56.99,
+    "total_volume_24h_usd": 82336565636.27,
+    "change_percent_24h": -7.94,
+    "fear_greed_value": 13,
     "fear_greed_classification": "Extreme Fear"
   }
 }
