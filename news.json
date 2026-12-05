@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-05T06:53:15.475290+00:00",
+  "updated": "2026-12-05T17:38:18.144305+00:00",
   "count": 111,
   "articles": [
+    {
+      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-05T16:46:36+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2291185106.jpg"
+    },
+    {
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-05T16:10:48+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/35efd4d2f1355b77e45c3fa0354688b974aa2550-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-05T14:31:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-05T14:28:51+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/6610272760e0e819f8da10134cb9e123b5d4b75a-1500x796.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-05T14:23:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6GEN8GP66RSSXHPQAF0HADV/binance-searchlight.jpg"
+    },
+    {
+      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-05T13:00:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/1f36f4b6075554c7a225b5bdef6b7d0bb9142a62-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-05T10:23:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3PS8B3233YZFS40258RE4KQ/hi-top-hacks-so-far-5.jpg"
+    },
+    {
+      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+      "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-05T09:00:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/ae67298326f644aa274bf9999ba37526e7377a80-2560x1920.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-05T07:46:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg"
+    },
     {
       "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
       "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718",
@@ -16,7 +88,7 @@
       "source": "CoinDesk",
       "region": "Crypto",
       "date": "2026-12-05T02:11:09+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/401f3288d4da5ba4969642bce206930be5682d7e-6447x4434.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      "image": null
     },
     {
       "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
@@ -73,14 +145,6 @@
       "region": "Crypto",
       "date": "2026-12-04T22:46:06+00:00",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2X3YT6NGAV29VGER3AJRNFW/hi-metaplanet-seeks-bitcoin-1.jpg"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-04T22:28:34+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
       "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
@@ -491,14 +555,6 @@
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/50b7af90e499c5bbc3291d9e29b21fad2166871b-6001x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
-      "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-04T06:00:00+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2194779803.jpg"
-    },
-    {
       "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
       "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
       "source": "CoinDesk",
@@ -513,14 +569,6 @@
       "region": "Crypto",
       "date": "2026-12-04T04:52:59+00:00",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZP1ZSYP9Z85FMM7V9ABWMY/hi-satoshis-100b-dormant-bitcoin-stash-what-happens-if-it-finally-moves.jpg"
-    },
-    {
-      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-      "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-04T04:16:22+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/ca2bce4dae5116a25566d49125e6287a980ee2e8-1900x1268.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
       "title": "Trump signs law making data centers pay their own grid costs",
@@ -555,14 +603,6 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YT6VMM97TM8ZFBSC9ZNZSJ/hi-cryptocurrency-vs-quantum-computing.png"
     },
     {
-      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-03T21:42:27+00:00",
-      "image": null
-    },
-    {
       "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
       "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -587,52 +627,12 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ZF47DDZ978GBXA3FCAVDQG/hi-bitcoins-quantum-upgrade-path-what-bip-360-changes-and-what-it-doesnt-1.jpg"
     },
     {
-      "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-      "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-03T18:27:37+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/5b447737cbb37b580c1293c8d94722780d032652-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
       "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
       "url": "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "region": "Crypto",
       "date": "2026-12-03T18:06:57+00:00",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB86GCD5H8EDPAHXZ81448/loan-cash-bitcoin.png"
-    },
-    {
-      "title": "Who gets paid when stablecoins reach Jamaica?",
-      "url": "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-03T17:21:49+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YD0EF2VBV6X19VM6JZT127/g20-discuss-crypto-in-japan-desk-table-meeting-hand-paper-people67.jpg"
-    },
-    {
-      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-03T17:03:38+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/422bf0c58d3c5d984b8ee7f8a379b85250db7bc2-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
-      "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-03T16:54:43+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8YB32VY25A3FTE6ASJYQGZF/hi-is-bitcoin-a-hedge-against-inflation-960x640.webp"
-    },
-    {
-      "title": "Sky co-founder resigns as foundation director after liquidity crunch",
-      "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-03T14:19:39+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8Y2W1P0E8B76N21EEG7XY5S/hi-layoffs-might-be-a-sign-of-the-market-maturingnew-1.jpg"
     },
     {
       "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
