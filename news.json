@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-05T17:38:18.144305+00:00",
+  "updated": "2026-12-06T06:52:09.480859+00:00",
   "count": 111,
   "articles": [
+    {
+      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-05T21:31:28+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sam-roy-jlNzAXIUvMo-unsplash.jpg"
+    },
+    {
+      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-05T19:26:21+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/valentin-Mg1ITBnXIag-unsplash.jpg"
+    },
+    {
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-05T17:56:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/f7984e16334ada4a66a960f49ac4931cf820bd4b-1124x533.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
     {
       "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
       "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777",
@@ -459,14 +483,6 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M908WEVVDNHDXC0DFNZZ2BPY/bear-bang-reg-falling-crypto-bitcoin-960x640.webp"
     },
     {
-      "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
-      "url": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-04T10:52:21+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/image-20-1.png"
-    },
-    {
       "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
       "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
       "source": "CoinDesk",
@@ -523,14 +539,6 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY4NF4ZF18SYBZB9D5JA4F/hi-how-a-small-crypto-trader-turned-k-into-m-using-a-high-risk-high-precision-strategy-metaplanet.jpg"
     },
     {
-      "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
-      "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-04T07:25:25+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/metaplanet-dome-e1796366987765.png"
-    },
-    {
       "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
       "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -553,14 +561,6 @@
       "region": "Crypto",
       "date": "2026-12-04T06:05:43+00:00",
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/50b7af90e499c5bbc3291d9e29b21fad2166871b-6001x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-      "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-04T04:53:55+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/e967c0a6b3495d0572d5a7ca83e35490a1e10f74-2048x1365.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
       "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",

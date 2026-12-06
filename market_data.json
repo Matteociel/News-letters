@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-05T17:38:20.401006+00:00",
+  "updated": "2026-12-06T06:52:11.433557+00:00",
   "source": "Yahoo Finance",
   "markets": {
     "bitcoin": {
-      "value": 44359.5,
-      "previous_close": 45419.41,
-      "change": -1059.91,
-      "change_percent": -2.33,
+      "value": 43737.47,
+      "previous_close": 43019.67,
+      "change": 717.8,
+      "change_percent": 1.67,
       "status": "ok",
       "symbol": "BTC-USD"
     },
     "ethereum": {
-      "value": 1358.01,
-      "previous_close": 1413.0953,
-      "change": -55.0853,
-      "change_percent": -3.9,
+      "value": 1390.56,
+      "previous_close": 1327.936,
+      "change": 62.624,
+      "change_percent": 4.72,
       "status": "ok",
       "symbol": "ETH-USD"
     },
     "solana": {
-      "value": 56.76,
-      "previous_close": 57.5825,
-      "change": -0.8225,
-      "change_percent": -1.43,
+      "value": 58.53,
+      "previous_close": 56.5442,
+      "change": 1.9858,
+      "change_percent": 3.51,
       "status": "ok",
       "symbol": "SOL-USD"
     },
     "chainlink": {
-      "value": 7.377,
-      "previous_close": 7.5323,
-      "change": -0.1553,
-      "change_percent": -2.06,
+      "value": 7.363,
+      "previous_close": 7.2632,
+      "change": 0.0998,
+      "change_percent": 1.37,
       "status": "ok",
       "symbol": "LINK-USD"
     },
     "bittensor": {
-      "value": 144.02,
-      "previous_close": 143.0693,
-      "change": 0.9507,
-      "change_percent": 0.66,
+      "value": 147.15,
+      "previous_close": 143.9403,
+      "change": 3.2097,
+      "change_percent": 2.23,
       "status": "ok",
       "symbol": "TAO22974-USD"
     },
@@ -100,11 +100,11 @@
     }
   },
   "crypto_global": {
-    "total_market_cap_usd": 1657245214637.57,
-    "btc_dominance": 53.4,
-    "total_volume_24h_usd": 258204726155.74,
-    "change_percent_24h": -12.77,
-    "fear_greed_value": 9,
+    "total_market_cap_usd": 1661103872355.75,
+    "btc_dominance": 52.88,
+    "total_volume_24h_usd": 158943522773.7,
+    "change_percent_24h": -3.34,
+    "fear_greed_value": 8,
     "fear_greed_classification": "Extreme Fear"
   }
 }
