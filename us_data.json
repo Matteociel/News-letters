@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-08T06:58:24.499116+00:00",
+  "updated": "2026-12-08T17:48:56.774406+00:00",
   "source": "Banque mondiale et banques fédérales américaines",
   "fed": {
     "value": 3.89,
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "target_min": 3.75,
     "target_max": 4.0
   },
@@ -32,17 +32,17 @@
   "forecasts": {
     "inflation": {
       "month": "December 2026",
-      "cpi": 3.83,
+      "cpi": 3.53,
       "core_cpi": 2.91,
-      "pce": 3.77,
+      "pce": 3.6,
       "core_pce": 3.34,
       "source": "Federal Reserve Bank of Cleveland",
       "type": "Nowcast annuel"
     },
     "gdp": {
-      "value": 3.1,
+      "value": 1.6,
       "quarter": "2026:Q4",
-      "date": "December 01, 2026",
+      "date": "December 08, 2026",
       "source": "Federal Reserve Bank of Atlanta",
       "type": "Nowcast de croissance annualisée"
     },
