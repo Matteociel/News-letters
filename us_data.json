@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T18:11:09.394596+00:00",
+  "updated": "2026-12-10T07:33:34.640368+00:00",
   "source": "Banque mondiale et banques fédérales américaines",
   "fed": {
     "value": 3.89,
@@ -8,10 +8,10 @@
     "target_max": 4.0
   },
   "next_fomc": {
-    "start": "2026-12-08",
-    "end": "2026-12-09",
+    "start": "2027-01-26",
+    "end": "2027-01-27",
     "decision_expected": true,
-    "decision_date": "2026-12-09",
+    "decision_date": "2027-01-27",
     "source": "Federal Reserve",
     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
