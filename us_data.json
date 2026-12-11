@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-11T07:27:54.940631+00:00",
+  "updated": "2026-12-11T18:15:57.491526+00:00",
   "source": "Banque mondiale et banques fédérales américaines",
   "fed": {
-    "value": 3.89,
-    "date": "2026-12-09",
-    "target_min": 3.75,
-    "target_max": 4.0
+    "value": 4.14,
+    "date": "2026-12-10",
+    "target_min": 4.0,
+    "target_max": 4.25
   },
   "next_fomc": {
     "start": "2027-01-26",
