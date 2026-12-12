@@ -1,7 +1,79 @@
 {
-  "updated": "2026-12-12T07:09:18.496035+00:00",
+  "updated": "2026-12-12T17:54:55.946228+00:00",
   "count": 111,
   "articles": [
+    {
+      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-12T17:43:48+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/15569874f2b9412edcf4f48704e5bbfac7d33fe1-2500x1560.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+      "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-12T17:16:39+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/422bf0c58d3c5d984b8ee7f8a379b85250db7bc2-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+      "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-12T16:55:48+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/878b5c61e448bcb5ef4702adf9702d65333a3d0d-1440x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-12T16:12:33+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/de-an-sun-ItMMYe6t5BQ-unsplash-scaled.jpg"
+    },
+    {
+      "title": "A 'Darwinian market' is coming, and Fed is the reason",
+      "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-12T15:00:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/142f133eb8b9e5c6e4517677a0b9a3402e76ca56-4556x3037.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+      "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-12T13:38:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/66db1281fcde449bcf29553049d5ba9e42f629ed-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-12T13:19:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-12T12:02:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9N1P9HWG79J7HM9Q5ETR8WY/hi-who-is-brian-armstrong.jpg"
+    },
+    {
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-12T09:13:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MR8D4C06RDZHCMBPRPRBED/anthonyscaramucci1.jpg"
+    },
     {
       "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
       "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -25,14 +97,6 @@
       "region": "Crypto",
       "date": "2026-12-11T23:38:01+00:00",
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/c55772d7fcbcce53437ae3205ad04488d9ba359a-3840x2160.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-11T21:57:21+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
       "title": "US lawmaker moves to block CFTC’s prediction market framework",
@@ -531,22 +595,6 @@
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1491619236-e1796921450802.jpg"
     },
     {
-      "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
-      "url": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-10T17:02:39+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/7ff3ffcc66f4299c4daf920e1a0bdf540fdb1015-3840x2160.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Tokenized Treasuries Now Pay More Yield Than Aave",
-      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-10-tokenized-treasuries-pay-more-yield-than-aave-451595",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-10T17:00:00+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Article-cover-image-Free-metaphor-choice_Output_01_2026-12-08_19-14-54.png"
-    },
-    {
       "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
       "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -571,60 +619,12 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4SBPCTGPG3FDASX5ZEZCYYW/aptos.jpg"
     },
     {
-      "title": "U.S. FDIC's approval of GENIUS Act rule means most regulators are set for stablecoins",
-      "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-10T16:25:10+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/838034250b73ac65749ea4217f1a09c1e8cce53f-4928x3264.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/10/crypto-for-advisors",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-10T16:12:47+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/40d9a5fee1dc28a938e5a7815abe8707a9ef72f0-6240x4160.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
-      "url": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-10T15:20:32+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/e5010be687a255fbd4ca9b45cb952c3ec72fe13a-6302x3545.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Selling everything is not a security plan",
-      "url": "https://www.coindesk.com/opinion/2026/12/10/selling-everything-is-not-a-security-plan",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-10T15:13:14+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/fd19d0c18953d3d47b382ef87e18828b5c875bf7-4720x3572.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
       "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
       "url": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "region": "Crypto",
       "date": "2026-12-10T13:20:33+00:00",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2T7NKWN03KJ6ZDTP8T7YWSJ/hi-ethereum-classic-under-the-regulatory-spotlight.jpg"
-    },
-    {
-      "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
-      "url": "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-10T12:49:50+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FS67C7VXXPFP0783B48TCB/hi-token-burning-explained-wlfi.jpg"
-    },
-    {
-      "title": "US bill targets anonymous access to foreign AI hacking tools",
-      "url": "https://cointelegraph.com/news/us-bipartisan-trace-act-targets-anonymous-access-ai-hacking-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-10T12:06:40+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9FW5BGW2PBXQ0QP5WJD0RRR/hi-us-senate-infrastructure-bill-doom-and-gloom-for-crypto-2.jpg"
     },
     {
       "title": "Frank Elderson: Interview with Milano Finanza",
