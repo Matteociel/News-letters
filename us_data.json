@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-15T07:33:07.927570+00:00",
+  "updated": "2026-12-15T18:09:52.125020+00:00",
   "source": "Banque mondiale et banques fédérales américaines",
   "fed": {
     "value": 4.14,
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "target_min": 4.0,
     "target_max": 4.25
   },
@@ -32,9 +32,9 @@
   "forecasts": {
     "inflation": {
       "month": "December 2026",
-      "cpi": 3.47,
+      "cpi": 3.44,
       "core_cpi": 2.93,
-      "pce": 3.56,
+      "pce": 3.54,
       "core_pce": 3.32,
       "source": "Federal Reserve Bank of Cleveland",
       "type": "Nowcast annuel"
