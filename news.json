@@ -1,7 +1,127 @@
 {
-  "updated": "2026-12-14T18:08:58.144126+00:00",
+  "updated": "2026-12-15T07:33:07.842272+00:00",
   "count": 111,
   "articles": [
+    {
+      "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+      "url": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-15T07:20:59+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/getty-buterin-scaled-e1797318205728.jpg"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-15T05:43:28+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+      "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-15T05:38:11+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W2E36HMTCP0ZWHJ8PK72HW/hi-crypto-needs-to-self-regulate-before-regulators-crack-down.jpg"
+    },
+    {
+      "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
+      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-15T05:11:00+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1341873811-scaled.jpg"
+    },
+    {
+      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+      "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-15T04:42:43+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/578d9bc7d97e708ddba0989167254bb8f0111c95-5184x3456.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "US states sue to block CFTC’s new prediction market rule",
+      "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-15T01:43:07+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VK41M6S3GMACCMAJDYMCQW/hi-5-key-highlights-of-the-secs-lawsuit-against-2.jpg"
+    },
+    {
+      "title": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
+      "url": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-14T23:59:32+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2298145110-594x594-1.jpg"
+    },
+    {
+      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+      "url": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-14T23:39:02+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VD0F1CG1S0RK4669YZPJMR/hi-how-blockchain-technology-is-used-in-supply-chain-management.jpg"
+    },
+    {
+      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+      "url": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-14T23:13:16+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/5b447737cbb37b580c1293c8d94722780d032652-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+      "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-14T22:29:25+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg"
+    },
+    {
+      "title": "US regulator kicks off stablecoin licensing under new federal rules",
+      "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-14T21:51:41+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V6A6WY314T41SDT4DS9WB6/hi-the-defi-stack-stablecoins-exchanges-synthetics-money-markets-and-insurance-spain.jpg"
+    },
+    {
+      "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+      "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-14T21:27:06+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V2D95A1XHZEEPNNJPMX02J/hi-china-exit-scam-1.png"
+    },
+    {
+      "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+      "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-14T20:32:08+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2263704737-594x594-1-1.jpg"
+    },
+    {
+      "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+      "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-14T20:08:57+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TX9FYYN64P6AMBG3Y7JB3Q/hi-top-hacks-so-far.png"
+    },
+    {
+      "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
+      "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-14T18:18:19+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TKQBJ2KWSEVWP3KHXG2MJC/hi-who-will-launch-altcoins-futures-not-cme-nft.png"
+    },
     {
       "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
       "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
@@ -9,6 +129,14 @@
       "region": "Crypto",
       "date": "2026-12-14T18:00:00+00:00",
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/7150e9147434709d0f26c49d26f21b2219558bef-2803x1577.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-14T17:40:15+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1491619295-scaled.jpg"
     },
     {
       "title": "ECB selects design for new euro banknotes",
@@ -20,7 +148,7 @@
     },
     {
       "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-      "url": "https://cointelegraph.com/news/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "url": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "region": "Crypto",
       "date": "2026-12-14T17:27:42+00:00",
@@ -195,7 +323,7 @@
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/da6fcb0f7f423df3c0e3abccb8c6eb27e20c09d6-1200x801.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
-      "title": "Live updates: Bitcoin back on defense after snapping 9-week losing streak",
+      "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly",
       "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
       "source": "CoinDesk",
       "region": "Crypto",
@@ -257,14 +385,6 @@
       "region": "Crypto",
       "date": "2026-12-14T06:29:54+00:00",
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/930abf9d2e281974b1e1d32960ddaec705148b13-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-14T05:54:37+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
       "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
@@ -443,22 +563,6 @@
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/de-an-sun-ItMMYe6t5BQ-unsplash-scaled.jpg"
     },
     {
-      "title": "A 'Darwinian market' is coming, and Fed is the reason",
-      "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-12T15:00:00+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/142f133eb8b9e5c6e4517677a0b9a3402e76ca56-4556x3037.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-      "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-12T13:38:00+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/66db1281fcde449bcf29553049d5ba9e42f629ed-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
       "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
       "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -483,14 +587,6 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9MFR9GHPC6KJ8BKNK83SWC2/hi-digitized-europe-the-shift-to-a-cashless-world-2.jpg"
     },
     {
-      "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
-      "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-12T05:40:00+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2297808052-3.jpg"
-    },
-    {
       "title": "US lawmaker moves to block CFTC’s prediction market framework",
       "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -507,36 +603,12 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9KB9W1N5ZVW7BBHE41Q4PY6/hi-mining-map-2.png"
     },
     {
-      "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
-      "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-11T20:16:59+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2267441328-scaled.jpg"
-    },
-    {
       "title": "Ledger finds 7 more apps affected by private key vulnerability",
       "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "region": "Crypto",
       "date": "2026-12-11T19:59:39+00:00",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9K0PM8835RMM2P6WBJVNGC1/hi-crypto-industry-reacts-to-ledgers-key-recovery-service-noting-both-good-and-bad-aspects.png"
-    },
-    {
-      "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-11T18:39:21+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1341874165-scaled.jpg"
-    },
-    {
-      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-      "url": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-11T17:51:22+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1638089906-scaled.jpg"
     },
     {
       "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
@@ -547,22 +619,6 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JZ3B1ZZY8ADNZEYNA5ZV3W/hi-why-oil-rich-investors-are-pushing-bitcoins-next-liquidity-wave-960x640.webp"
     },
     {
-      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-      "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-11T17:05:44+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JV9FC824AWPEFVNASC1KQB/hi-goldman-sachs-and-bitcoin-etf-1.png"
-    },
-    {
-      "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-11T17:00:11+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1400326189-1.jpg"
-    },
-    {
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
       "source": "Federal Reserve",
@@ -571,68 +627,12 @@
       "image": "https://www.federalreserve.gov/images/social-media/social-default-image-twitter.jpg"
     },
     {
-      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-      "url": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-11T13:15:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JK18APY356SYTBKM7A8VYG/robinhood-2.jpg"
-    },
-    {
-      "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-      "url": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-11T12:41:31+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2QZ8PA38PE2N6K2QE0N13TT/hi-top-5-biggest-mining-farms-zcash-2.jpg"
-    },
-    {
-      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-      "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-11T11:52:08+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png"
-    },
-    {
-      "title": "THORChain proposal offers nodes a way to turn away illicit funds",
-      "url": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-11T11:08:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J9FGFHA852TRCHZ53PZ976/crypto-aml-1.jpg"
-    },
-    {
-      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-      "url": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-11T10:02:35+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6RFZC8EDJXT26642DWHC0EV/hi-the-crypto-act-explained-nigeria-1.jpg"
-    },
-    {
       "title": "Major Economic Indicators Latest Numbers",
       "url": "https://www.bls.gov/bls/",
       "source": "Bureau of Labor Statistics",
       "region": "États-Unis",
       "date": "2026-12-11T10:01:02-05:00",
       "image": null
-    },
-    {
-      "title": "Washington state judge rules Coinbase staking is not a security",
-      "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-11T09:14:53+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9J1JRZP0MSD8QX0DQSQTF5F/hi-the-action-against-coinbase-is-bad-news-2.jpg"
-    },
-    {
-      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-      "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-11T07:58:36+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9HZEE06G99VHCXCQMHRT21N/crypto-bitcoin-falling-1.jpg"
     },
     {
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
