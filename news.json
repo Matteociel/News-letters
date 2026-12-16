@@ -1,7 +1,207 @@
 {
-  "updated": "2026-12-16T06:35:26.923430+00:00",
+  "updated": "2026-12-16T17:25:59.722068+00:00",
   "count": 111,
   "articles": [
+    {
+      "title": "Stablecoin Supply Lowest Level Since 2025",
+      "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-16T16:45:04+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/untitled_Resize_2026-12-16_16-42-42.png"
+    },
+    {
+      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+      "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-16T16:24:15+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZPZVE7DED0HDMVZXDX5VA9/analysic-analytics-coat-of-arms-red-bear-bitcoin-1.jpg"
+    },
+    {
+      "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-16T16:07:03+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-940720432-scaled.jpg"
+    },
+    {
+      "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
+      "url": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-16T16:01:47+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/38b95887c36694f1eb6785def8e9fef7464fc126-7680x4320.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic’s open within 0.2%",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-16T16:00:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/401bfec40039dbd71d0f355d9682b235969fc70b-6808x4539.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+      "url": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-16T15:15:50+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1310443789-scaled.jpg"
+    },
+    {
+      "title": "Bitcoin's obituaries are back, and that's a good thing",
+      "url": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-16T14:00:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/ae43cbfb354d5d9605dba1824a2ec35e344be24e-6128x4085.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
+      "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-16T14:00:00+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2264548467-scaled.jpg"
+    },
+    {
+      "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-16T13:55:46+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2240312575-scaled.jpg"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-16T13:44:09+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+      "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-16T13:15:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZAD2ERRQ2BQ0TP4C934GC3/hi-how-to-stake-ethereum-eth-7-steps-to-start-earning-rewards.jpg"
+    },
+    {
+      "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
+      "url": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-16T13:13:29+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/fdbe373e14af3c2b56aa1fabe31d9e28e97d2801-5646x3911.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+      "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-16T13:05:34+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCFGTGJ66RY49229JVJSMN/hi-can-quantum-computers-mine-bitcoin-faster.jpg"
+    },
+    {
+      "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+      "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-16T13:00:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/26cc03f1fcde435550e8c780b6b3c3763037444e-3840x2160.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
+      "url": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-16T13:00:00+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-169190676-scaled.jpg"
+    },
+    {
+      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-16T12:21:44+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/da466ea919b25cdcf0cf375d20ff432d9c2a41cb-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Live updates: Bitcoin set to re-test lows as stocks and dollar surge",
+      "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-16T12:01:03+00:00",
+      "image": null
+    },
+    {
+      "title": "China's 10-year yield hits record low, and Bank of America flags recession risk",
+      "url": "https://www.coindesk.com/markets/2026/12/16/china-s-10-year-yield-hits-record-low-and-bank-of-america-flags-recession-risk",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-16T11:05:11+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/8b075d099e598ae6a929e4d56c9a2336b815d242-4709x3143.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
+      "url": "https://www.theblock.co/news/defi/2026-12-16-curve-finance-chainlink-layerzero-455755",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-16T11:00:00+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/curve-finance.png"
+    },
+    {
+      "title": "A 100-year old Wall Street signal flashes red as U.S. rates head higher, may foretell deeper slide",
+      "url": "https://www.coindesk.com/markets/2026/12/16/a-100-year-old-wall-street-signal-flashes-red-as-u-s-rates-head-higher-may-foretell-deeper-slide",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-16T10:45:46+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/13c77a3ee445a57488ceb1448b4eb137028eac1c-1344x756.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+      "url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-16T10:26:07+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z38KGDG022TNJQP326JRNK/hi-blockchain-based-voting-systems-have-potential-despite-security-concerns.jpg"
+    },
+    {
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-16T10:05:34+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YZ6KK2H7PJKSZ2YEY3JA0M/11111111-2.png"
+    },
+    {
+      "title": "Major Economic Indicators Latest Numbers",
+      "url": "https://www.bls.gov/bls/",
+      "source": "Bureau of Labor Statistics",
+      "region": "États-Unis",
+      "date": "2026-12-16T10:00:25-05:00",
+      "image": null
+    },
+    {
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-16T08:43:09+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9YTJGGNB3YX44HJRSSBEQG6/hi-what-bitcoins-funding-rate-really-tells-you-1.jpg"
+    },
+    {
+      "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+      "url": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-16T08:07:29+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1XWJSJ8XM9PBWB2HGFX3KCS/zcash-rally-etf-grayscale-privacy-coins.jpg"
+    },
     {
       "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
       "url": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
@@ -9,14 +209,6 @@
       "region": "Crypto",
       "date": "2026-12-16T06:34:54+00:00",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809496-scaled.jpg"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-16T05:54:59+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
       "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
@@ -259,22 +451,6 @@
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2236222943-e1797341813749.jpg"
     },
     {
-      "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
-      "url": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-15T13:35:02+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2247056224-e1797332932881.jpg"
-    },
-    {
-      "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
-      "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-15T13:31:02+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/nyse-scaled-e1797310558223.jpg"
-    },
-    {
       "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
       "url": "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -299,14 +475,6 @@
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/8c2d1d6c9e47c3db1e4becaf1739fb8dce590d3b-3600x2400.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
-      "title": "Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
-      "url": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-15T13:00:00+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-901110168-scaled.jpg"
-    },
-    {
       "title": "Ledger traces private key vulnerability to operating system bug",
       "url": "https://cointelegraph.com/news/ledger-traces-private-key-vulnerability-operating-system-bug?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -323,14 +491,6 @@
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/9b817a5eaf29fda70004ae3eee031475764e3ab2-1500x996.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
-      "title": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
-      "url": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-15T12:03:46+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1238606977-scaled.jpg"
-    },
-    {
       "title": "Euroclear, French central bank launch tokenized debt in $322B market",
       "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -345,14 +505,6 @@
       "region": "Crypto",
       "date": "2026-12-15T11:30:00+00:00",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9VG4E2GN0K5ZT4VMK1FTD52/sweating-coin-character.png"
-    },
-    {
-      "title": "Zama expands beyond Ethereum with confidential tokens on BNB Chain, targets 2027 mainnet launch",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-15-zama-expands-beyond-ethereum-with-confidential-tokens-bnb-chain-targets-2027-mainnet-launch-455300",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-15T11:05:02+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2122332814.jpg"
     },
     {
       "title": "EU regulator urges crypto users to avoid unauthorized providers",
@@ -379,36 +531,12 @@
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/693575c5c547ec149e1c707e4ac159476905398f-600x338.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
-      "title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
-      "url": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-15T10:18:41+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211650139-scaled-e1797328288567.jpg"
-    },
-    {
       "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
       "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "region": "Crypto",
       "date": "2026-12-15T09:48:27+00:00",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B27R03S25W5PV8HBSRKACE/hi-the-perfect-storm-defi-hacks-will-advance-the-crypto-sector-moving-forward-2.jpg"
-    },
-    {
-      "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
-      "url": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-15T08:38:32+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1403389740-scaled.jpg"
-    },
-    {
-      "title": "Major Economic Indicators Latest Numbers",
-      "url": "https://www.bls.gov/bls/",
-      "source": "Bureau of Labor Statistics",
-      "region": "États-Unis",
-      "date": "2026-12-15T08:32:47-05:00",
-      "image": null
     },
     {
       "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
@@ -467,46 +595,6 @@
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/5b447737cbb37b580c1293c8d94722780d032652-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
-      "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
-      "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-14T22:29:25+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HKH1HH1DMHKVCZWY8RFR6Q/b-lawsuit-kalshi-3.jpg"
-    },
-    {
-      "title": "US regulator kicks off stablecoin licensing under new federal rules",
-      "url": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-14T21:51:41+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V6A6WY314T41SDT4DS9WB6/hi-the-defi-stack-stablecoins-exchanges-synthetics-money-markets-and-insurance-spain.jpg"
-    },
-    {
-      "title": "US disrupts Akira ransomware network following $3M USDT seizure",
-      "url": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-14T21:27:06+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9V2D95A1XHZEEPNNJPMX02J/hi-china-exit-scam-1.png"
-    },
-    {
-      "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
-      "url": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-14T20:08:57+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TX9FYYN64P6AMBG3Y7JB3Q/hi-top-hacks-so-far.png"
-    },
-    {
-      "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
-      "url": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-14T18:18:19+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9TKQBJ2KWSEVWP3KHXG2MJC/hi-who-will-launch-altcoins-futures-not-cme-nft.png"
-    },
-    {
       "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
       "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
       "source": "CoinDesk",
@@ -523,14 +611,6 @@
       "image": "https://www.ecb.europa.eu/press/shared/img/socialmedia/social-default.jpg?0ef1632c35edede913681bb76af694a4"
     },
     {
-      "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-      "url": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-14T17:27:42+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M79N7DA5EN5QTEX2W50DFFNH/hi-so-what-is-happening-to-bitcoin-bear-market-1.jpg"
-    },
-    {
       "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
       "url": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
       "source": "CoinDesk",
@@ -539,92 +619,12 @@
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/b5758412ecdd24d3e01a7d4d410665462a0f2b43-4031x2267.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
-      "title": "In the age of AI, cryptography cannot stand still",
-      "url": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-14T16:33:08+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/21894a07aa7b47fc854bfee59ec12369c69afd37-3840x2160.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
       "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
       "source": "Banque centrale européenne",
       "region": "Europe",
       "date": "2026-12-14T16:00:00+01:00",
       "image": "https://www.ecb.europa.eu/press/shared/img/socialmedia/social-default.jpg?0ef1632c35edede913681bb76af694a4"
-    },
-    {
-      "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
-      "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-14T15:09:46+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/944363f4f174aa846c82fe3ee5a0bfb52091ae75-1920x1030.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
-      "url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-14T14:00:00+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/0395397c5fc18e9e6bf9cde25ca95968e3be5d4d-3500x2334.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-      "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-14T13:22:54+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M512PJ7T3H0MKWY3KK1SEH21/strategy.jpg"
-    },
-    {
-      "title": "The bond market is trying to tell us something. Risk assets may not like it",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-14T12:15:00+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/993155caabf992e97c0a0b4480560a1ccbcf1886-1280x720.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
-      "url": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-14T12:14:44+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/7863e30b8c5511b68b91043a228ce3b5235c6c49-5616x3744.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Kremlin-backed A7 took in $10.4 billion of Tether's USDT to pay for Russian imports",
-      "url": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-14T10:54:44+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/e0e252f918f378262de38c78e965cda83f6d406e-1067x800.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
-      "url": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-14T10:16:02+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/da6fcb0f7f423df3c0e3abccb8c6eb27e20c09d6-1200x801.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly",
-      "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-14T10:09:04+00:00",
-      "image": null
-    },
-    {
-      "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
-      "url": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-14T09:14:58+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/ac5a3a2f506a6623bbcb165eff86a9bd8f3aee55-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
