@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-20T06:31:51.930887+00:00",
+  "updated": "2026-12-20T17:42:22.991848+00:00",
   "source": "Yahoo Finance",
   "markets": {
     "bitcoin": {
-      "value": 46643.12,
+      "value": 46785.43,
       "previous_close": 47038.066,
-      "change": -394.946,
-      "change_percent": -0.84,
+      "change": -252.636,
+      "change_percent": -0.54,
       "status": "ok",
       "symbol": "BTC-USD"
     },
     "ethereum": {
-      "value": 1553.02,
+      "value": 1549.33,
       "previous_close": 1563.3247,
-      "change": -10.3047,
-      "change_percent": -0.66,
+      "change": -13.9947,
+      "change_percent": -0.9,
       "status": "ok",
       "symbol": "ETH-USD"
     },
     "solana": {
-      "value": 59.54,
+      "value": 60.31,
       "previous_close": 60.2819,
-      "change": -0.7419,
-      "change_percent": -1.23,
+      "change": 0.0281,
+      "change_percent": 0.05,
       "status": "ok",
       "symbol": "SOL-USD"
     },
     "chainlink": {
-      "value": 7.861,
+      "value": 7.968,
       "previous_close": 7.9033,
-      "change": -0.0423,
-      "change_percent": -0.54,
+      "change": 0.0647,
+      "change_percent": 0.82,
       "status": "ok",
       "symbol": "LINK-USD"
     },
     "bittensor": {
-      "value": 175.21,
+      "value": 172.1,
       "previous_close": 178.6293,
-      "change": -3.4193,
-      "change_percent": -1.91,
+      "change": -6.5293,
+      "change_percent": -3.66,
       "status": "ok",
       "symbol": "TAO22974-USD"
     },
@@ -100,10 +100,10 @@
     }
   },
   "crypto_global": {
-    "total_market_cap_usd": 1757685988373.46,
-    "btc_dominance": 53.27,
-    "total_volume_24h_usd": 39498116838.26,
-    "change_percent_24h": -3.6,
+    "total_market_cap_usd": 1731919886793.84,
+    "btc_dominance": 54.29,
+    "total_volume_24h_usd": 40259174713.48,
+    "change_percent_24h": -5.24,
     "fear_greed_value": 13,
     "fear_greed_classification": "Extreme Fear"
   }
