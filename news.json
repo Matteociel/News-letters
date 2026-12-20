@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-19T17:17:49.352060+00:00",
+  "updated": "2026-12-20T06:31:49.286697+00:00",
   "count": 101,
   "articles": [
+    {
+      "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-19T23:08:53+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Canton-post-quantum-header-scaled.jpg"
+    },
+    {
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-19T21:47:34+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sasun-bughdaryan-KdCJ1nIkgOU-unsplash-scaled.jpg"
+    },
+    {
+      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+      "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-19T18:32:21+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kier-in-sight-archives-GJr3JFS5Xls-unsplash-scaled.jpg"
+    },
     {
       "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
       "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
@@ -435,14 +459,6 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2JAEH0MGD2NR7DBDD5YWXC/book-regulation-lawnew.png"
     },
     {
-      "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-      "url": "https://www.theblock.co/news/business/2026-12-17-ondo-perps-chainlink-data-streams-us-stock-perpetuals-455969",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-17T18:05:02+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/tyler-prahm-lmV3gJSAgbo-unsplash-scaled.jpg"
-    },
-    {
       "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
       "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
       "source": "CoinDesk",
@@ -465,22 +481,6 @@
       "region": "Crypto",
       "date": "2026-12-17T17:12:06+00:00",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0DK1MEVPJT6H4HB4B2BWJZ/congress-green-glow"
-    },
-    {
-      "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
-      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-17T17:00:00+00:00",
-      "image": null
-    },
-    {
-      "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
-      "url": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-17T16:55:02+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sreeram-kannan.jpg"
     },
     {
       "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
