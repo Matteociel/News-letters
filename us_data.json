@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22T06:42:49.495493+00:00",
+  "updated": "2026-12-22T17:31:57.441140+00:00",
   "source": "Banque mondiale et banques fédérales américaines",
   "fed": {
     "value": 4.14,
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "target_min": 4.0,
     "target_max": 4.25
   },
