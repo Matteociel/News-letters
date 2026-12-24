@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:34:23.419127+00:00",
+  "updated": "2026-12-24T06:43:35.500836+00:00",
   "source": "Banque mondiale et banques fédérales américaines",
   "fed": {
     "value": 4.14,
@@ -40,9 +40,9 @@
       "type": "Nowcast annuel"
     },
     "gdp": {
-      "value": 1.5,
+      "value": 0.8,
       "quarter": "2026:Q4",
-      "date": "December 17, 2026",
+      "date": "December 23, 2026",
       "source": "Federal Reserve Bank of Atlanta",
       "type": "Nowcast de croissance annualisée"
     },
