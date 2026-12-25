@@ -1,7 +1,111 @@
 {
-  "updated": "2026-12-25T06:47:08.023148+00:00",
-  "count": 100,
+  "updated": "2026-12-25T17:28:44.632177+00:00",
+  "count": 152,
   "articles": [
+    {
+      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+      "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-25T17:00:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/69a45ca3450eacf937b0396c813a54e06d003bb1-556x312.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-25T16:04:58+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp"
+    },
+    {
+      "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-25T15:01:03+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809387-scaled.jpg"
+    },
+    {
+      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
+      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-25T15:00:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/bc65ca1d208b82fa90937e6e870123016585781c-4672x3096.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-25T14:24:30+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/95065965bd9d8b2fdbe8c67714967407854d20e5-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-25T13:33:38+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-25T13:31:41+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png"
+    },
+    {
+      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
+      "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-25T13:00:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/333db2ac6429c13170ebdacdfd4cae413b017a08-4922x2769.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+      "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-25T12:30:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/1eef11e7f11451bd533a2ba2fd9dbee825d513cf-1500x1000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+      "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-25T11:30:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/5163083009ada58cbe961b561eb5fc8b73427097-3014x1454.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-25T09:42:25+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png"
+    },
+    {
+      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
+      "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-25T09:37:58+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/bce1c7ed442ff020907048f3be45f5d93bba5bd3-3499x1968.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-25T08:44:07+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAP3Z9W7FS7T4A4FZFNJ764M/analysis-analytic-xmas-tree-present-happy-new-year.jpg"
+    },
     {
       "title": "China moves to ban building, selling and even storing bitcoin mining machines",
       "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
@@ -11,20 +115,12 @@
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/581d6ca42b2d957d2c4718bae492ad0af231d3ee-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
-      "title": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
+      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
       "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
       "source": "CoinDesk",
       "region": "Crypto",
       "date": "2026-12-25T06:12:21+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/d2f58924f4e8e51193b351b7b4f798fd6d2a9935-1504x832.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-25T06:00:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/5593be60de4c01116ba4139c9e62bfb2fa16b3e1-1520x856.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
       "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
@@ -307,28 +403,12 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAHA991RHARM1NMFXDAV615Q/hi-what-is-ethereum-encryption-1.jpg"
     },
     {
-      "title": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-      "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-23T12:09:01+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/453b61596b91559a86e766222e8ef87140edb50f-1920x1080.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
       "title": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
       "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "region": "Crypto",
       "date": "2026-12-23T11:46:08+00:00",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH8YFKQQPS3K33E9T54K2P2/hand-coin-laptop-hack-crypto.jpg"
-    },
-    {
-      "title": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-      "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-23T11:05:30+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/ec46b48c1a8d91acf38649784fedf74e18f59bc4-3939x2626.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
       "title": "How to survive a merry little crypto interrogation this Christmas",
@@ -363,6 +443,22 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAGZK0BCC3GCVVZ2WZE50ZB1/hi-china-mining-ban-1.jpg"
     },
     {
+      "title": "Personal Income and Outlays, November 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-12-23T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+      "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-12-23T08:30:00-05:00",
+      "image": null
+    },
+    {
       "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
       "url": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
       "source": "The Block",
@@ -371,36 +467,12 @@
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2286063628-scaled.jpg"
     },
     {
-      "title": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-      "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-23T06:43:02+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/401bfec40039dbd71d0f355d9682b235969fc70b-6808x4539.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-      "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-23T06:02:31+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/abede0eca4b80cc389ec36ebc98f16dd093e9a88-3866x2899.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
       "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
       "url": "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
       "source": "The Block",
       "region": "Crypto",
       "date": "2026-12-23T06:00:00+00:00",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2305894110-scaled.jpg"
-    },
-    {
-      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-      "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-23T05:21:39+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/7df47bc493288e9906477fe85bd7ea2906e4e186-3200x1800.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
       "title": "Governments take services offline as AI hackers threaten Christmas",
@@ -427,60 +499,12 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg"
     },
     {
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-22T22:04:29+00:00",
-      "image": null
-    },
-    {
       "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
       "source": "The Block",
       "region": "Crypto",
       "date": "2026-12-22T21:25:07+00:00",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-902257358-scaled.jpg"
-    },
-    {
-      "title": "Gemini expands prediction market business as crypto trading slows",
-      "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-22T20:29:20+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFFVM5EF557KSRQT36933J2/winklevoss-twins-with-football.png"
-    },
-    {
-      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-      "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-22T19:45:13+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png"
-    },
-    {
-      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-      "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-22T19:22:24+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png"
-    },
-    {
-      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-22T19:09:44+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF61XXSSB80Y3PCJ272MCNP/hi-public-key-encryption-vs-digital-signatures-genius-act.png"
-    },
-    {
-      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-      "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-22T16:39:20+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/f8247ad03ed0ee80d0bc837f451e14221f8fa7f3-1900x1067.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
       "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
@@ -513,14 +537,6 @@
       "region": "Crypto",
       "date": "2026-12-22T04:45:00+00:00",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Michael_Saylor_54559703245-scaled.jpg"
-    },
-    {
-      "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
-      "url": "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-21T21:46:39+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1500057188-594x594-1.jpg"
     },
     {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
@@ -577,6 +593,14 @@
       "region": "Europe",
       "date": "2026-12-18T10:00:00+01:00",
       "image": "https://www.ecb.europa.eu/press/shared/img/socialmedia/social-default.jpg?0ef1632c35edede913681bb76af694a4"
+    },
+    {
+      "title": "U.S. International Transactions and Investment Position, 3rd Quarter 2026",
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-12-18T08:30:00-05:00",
+      "image": null
     },
     {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -651,6 +675,14 @@
       "image": "https://www.federalreserve.gov/images/social-media/social-default-image-twitter.jpg"
     },
     {
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State, 2025",
+      "url": "https://www.bea.gov/news/2026/real-personal-consumption-expenditures-state-and-real-personal-income-state-2025",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-12-10T08:30:00-05:00",
+      "image": null
+    },
+    {
       "title": "Frank Elderson: Interview with Milano Finanza",
       "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
       "source": "Banque centrale européenne",
@@ -681,6 +713,14 @@
       "region": "Europe",
       "date": "2026-12-09T18:30:00+01:00",
       "image": "https://www.ecb.europa.eu/press/key/shared/img/socialmedia/social-default.jpg?0dbb2de262f4f1fcaeae410be132177a"
+    },
+    {
+      "title": "U.S. International Trade in Goods and Services, October 2026",
+      "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-october-2026",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-12-08T08:30:00-05:00",
+      "image": null
     },
     {
       "title": "Philip R. Lane: Interview with Le Monde",
@@ -715,6 +755,14 @@
       "image": "https://www.ecb.europa.eu/press/key/shared/img/socialmedia/social-default.jpg?0dbb2de262f4f1fcaeae410be132177a"
     },
     {
+      "title": "GDP by County and Personal Income by County, 2025",
+      "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-12-02T08:30:00-05:00",
+      "image": null
+    },
+    {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
       "source": "Federal Reserve",
@@ -737,6 +785,14 @@
       "region": "États-Unis",
       "date": "2026-11-25T20:00:00+00:00",
       "image": "https://www.federalreserve.gov/images/social-media/social-default-image-twitter.jpg"
+    },
+    {
+      "title": "Personal Income and Outlays, October 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-11-25T08:30:00-05:00",
+      "image": null
     },
     {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -763,6 +819,14 @@
       "image": "https://www.federalreserve.gov/images/social-media/social-default-image-twitter.jpg"
     },
     {
+      "title": "Activities of U.S. Multinational Enterprises, 2024",
+      "url": "https://www.bea.gov/news/2026/activities-us-multinational-enterprises-2024",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-11-20T08:30:00-05:00",
+      "image": null
+    },
+    {
       "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
       "source": "Federal Reserve",
@@ -777,6 +841,14 @@
       "region": "États-Unis",
       "date": "2026-11-18T19:00:00+00:00",
       "image": "https://www.federalreserve.gov/images/social-media/social-default-image-twitter.jpg"
+    },
+    {
+      "title": "Outdoor Recreation Economic Statistics, U.S. and States, 2025",
+      "url": "https://www.bea.gov/news/2026/outdoor-recreation-economic-statistics-us-and-states-2025",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-11-18T10:00:00-05:00",
+      "image": null
     },
     {
       "title": "Agencies extend comment period for proposed third-party risk management guidance",
@@ -801,6 +873,350 @@
       "region": "États-Unis",
       "date": "2026-11-12T17:45:00+00:00",
       "image": "https://www.federalreserve.gov/images/social-media/social-default-image-twitter.jpg"
+    },
+    {
+      "title": "Personal Income and Outlays, September 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-september-2026",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-10-29T08:30:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Personal Income and Outlays, July 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-july-2026",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-08-26T08:30:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Personal Income and Outlays, June 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-june-2026",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-07-30T08:30:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Direct Investment by Country and Industry, 2025",
+      "url": "https://www.bea.gov/news/2026/direct-investment-country-and-industry-2025",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-07-21T08:30:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Activities of U.S. Affiliates of Foreign Multinational Enterprises, 2024",
+      "url": "https://www.bea.gov/news/2026/activities-us-affiliates-foreign-multinational-enterprises-2024",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-07-10T08:30:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Personal Income and Outlays, May 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-may-2026",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-06-25T08:30:00-04:00",
+      "image": null
+    },
+    {
+      "title": "New Foreign Direct Investment in the United States, 2025",
+      "url": "https://www.bea.gov/news/2026/new-foreign-direct-investment-united-states-2025",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-06-10T08:30:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Personal Income and Outlays, April 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-april-2026",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-05-28T08:30:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Personal Income and Outlays, January 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-january-2026",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-03-13T08:31:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Personal Income and Outlays, December 2025",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-december-2025",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-02-20T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "GDP (Advance Estimate), 4th Quarter and Year 2025",
+      "url": "www.bea.gov/news/2026/gdp-advance-estimate-4th-quarter-and-year-2025",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-02-20T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product by County and Personal Income by County, 2024",
+      "url": "https://www.bea.gov/news/2026/gross-domestic-product-county-and-personal-income-county-2024",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-02-05T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product by State and Personal Income by State, 3rd Quarter 2025",
+      "url": "https://www.bea.gov/news/2026/gross-domestic-product-state-and-personal-income-state-3rd-quarter-2025",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-01-23T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "U.S. International Investment Position, 3rd Quarter 2025",
+      "url": "https://www.bea.gov/news/2026/us-international-investment-position-3rd-quarter-2025",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-01-16T10:00:00-05:00",
+      "image": null
+    },
+    {
+      "title": "U.S. International Transactions, 3rd Quarter 2025",
+      "url": "https://www.bea.gov/news/2026/us-international-transactions-3rd-quarter-2025",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2026-01-14T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product for Puerto Rico, 2023",
+      "url": "https://www.bea.gov/news/2025/gross-domestic-product-puerto-rico-2023",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2025-09-16T10:00:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Marine Economy Satellite Account, 2023",
+      "url": "https://www.bea.gov/news/2025/marine-economy-satellite-account-2023",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2025-06-05T10:00:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Arts and Cultural Production Satellite Account, U.S. and States, 2023",
+      "url": "https://www.bea.gov/news/2025/arts-and-cultural-production-satellite-account-us-and-states-2023",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2025-04-02T10:00:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State and Metropolitan Area, 2023",
+      "url": "https://www.bea.gov/news/2024/real-personal-consumption-expenditures-state-and-real-personal-income-state-and",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2024-12-12T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product by County and Metropolitan Area, 2023",
+      "url": "https://www.bea.gov/news/2024/gross-domestic-product-county-and-metropolitan-area-2023",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2024-12-04T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product for the Commonwealth of the Northern Mariana Islands, 2021 and 2022",
+      "url": "https://www.bea.gov/news/2024/gross-domestic-product-commonwealth-northern-mariana-islands-2021-and-2022",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2024-11-21T18:00:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Outdoor Recreation Satellite Account, U.S. and States, 2023",
+      "url": "https://www.bea.gov/news/2024/outdoor-recreation-satellite-account-us-and-states-2023",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2024-11-20T10:00:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Personal Income by County and Metropolitan Area, 2023",
+      "url": "https://www.bea.gov/news/2024/personal-income-county-and-metropolitan-area-2023",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2024-11-14T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Personal Consumption Expenditures by State, 2023",
+      "url": "https://www.bea.gov/news/2024/personal-consumption-expenditures-state-2023",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2024-10-03T08:30:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product for the U.S. Virgin Islands, 2022",
+      "url": "https://www.bea.gov/news/2024/gross-domestic-product-us-virgin-islands-2022",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2024-06-17T10:00:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product for Guam, 2022",
+      "url": "https://www.bea.gov/news/2024/gross-domestic-product-guam-2022",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2024-04-15T19:00:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product by State, 2nd Quarter 2023 and Comprehensive Update",
+      "url": "https://www.bea.gov/news/2023/gross-domestic-product-state-2nd-quarter-2023-and-comprehensive-update",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2023-12-05T10:00:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product by Industry, 2nd Quarter 2023 and Comprehensive Update",
+      "url": "https://www.bea.gov/news/2023/gross-domestic-product-industry-2nd-quarter-2023-and-comprehensive-update",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2023-12-05T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product for American Samoa, 2022",
+      "url": "https://www.bea.gov/news/2023/gross-domestic-product-american-samoa-2022",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2023-10-20T15:30:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Personal Income by State, 2nd Quarter 2023",
+      "url": "https://www.bea.gov/news/2023/personal-income-state-2nd-quarter-2023",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2023-09-29T10:00:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product by County, 2021",
+      "url": "https://www.bea.gov/news/2022/gross-domestic-product-county-2021",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2022-12-08T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Real Personal Consumption Expenditures and Personal Income by State, 2020",
+      "url": "https://www.bea.gov/news/2021/real-personal-consumption-expenditures-state-and-real-personal-income-state-and",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2021-12-14T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product for the CNMI, 2019",
+      "url": "https://www.bea.gov/news/2021/gross-domestic-product-cnmi-2019",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2021-04-06T19:00:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Real Personal Income by State and Metropolitan Area, 2019",
+      "url": "https://www.bea.gov/news/2020/real-personal-income-state-and-metropolitan-area-2019",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2020-12-15T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "State Quarterly Personal Income, 3rd quarter 2019",
+      "url": "https://www.bea.gov/news/2019/state-personal-income-third-quarter-2019",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2019-12-18T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Local Area Gross Domestic Product, 2018",
+      "url": "https://www.bea.gov/news/2019/local-area-gross-domestic-product-2018",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2019-12-12T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product for the Commonwealth of the Northern Mariana Islands (CNMI), 2018",
+      "url": "https://www.bea.gov/news/2019/gross-domestic-product-commonwealth-northern-mariana-islands-cnmi-2018",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2019-11-06T19:00:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product for U.S. Virgin Islands (USVI), 2017",
+      "url": "https://www.bea.gov/news/2018/us-virgin-islands-gdp-decreases-2017",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2018-12-17T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Foreign Direct Investment by Country and Industry, 2017",
+      "url": "https://apps.bea.gov/newsreleases/international/fdici/2018/fdici0718.htm",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2018-07-30T08:30:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Travel and Tourism Satellite Accounts, 3rd quarter 2017",
+      "url": "https://apps.bea.gov/newsreleases/industry/tourism/2017/tour317.htm",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2017-12-13T08:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Gross Domestic Product by Metropolitan Area, 2016",
+      "url": "https://apps.bea.gov/newsreleases/regional/gdp_metro/2017/gdp_metro0917.htm",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2017-09-20T08:30:00-04:00",
+      "image": null
+    },
+    {
+      "title": "Benchmark Input-Output Account of the U.S. Economy, 2007",
+      "url": "https://apps.bea.gov/newsreleases/industry/io/2013/io1213.htm",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2013-12-18T10:30:00-05:00",
+      "image": null
+    },
+    {
+      "title": "Summary Estimates for Multinational Companies, 2011",
+      "url": "https://apps.bea.gov/newsreleases/international/mnc/2013/mnc2011.htm",
+      "source": "Bureau of Economic Analysis",
+      "region": "États-Unis",
+      "date": "2013-04-18T08:30:00-04:00",
+      "image": null
     }
   ]
 }
