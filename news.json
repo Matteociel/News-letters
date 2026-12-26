@@ -1,7 +1,55 @@
 {
-  "updated": "2026-12-26T06:32:12.848117+00:00",
+  "updated": "2026-12-26T20:37:03.261066+00:00",
   "count": 152,
   "articles": [
+    {
+      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-26T19:09:56+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2271276700-scaled.jpg"
+    },
+    {
+      "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+      "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-26T18:12:39+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2261262425-scaled.jpg"
+    },
+    {
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-26T18:00:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg"
+    },
+    {
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-26T17:30:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/f9d653d13073af7f54dbda2d28f8635c886337f7-1912x1075.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-26T12:30:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/422bf0c58d3c5d984b8ee7f8a379b85250db7bc2-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-26T12:00:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png"
+    },
     {
       "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
       "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
@@ -291,22 +339,6 @@
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/b040196030a3332c5f6afd2f860ef7c3b7be01b4-3508x2480.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
-      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-      "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-24T05:59:43+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/62ca7cc2ba0bfa227496ccb64259e5ff6a98b4bd-1080x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-      "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-24T05:28:15+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/4e9b4fc10f323d6782a7f938b1c23617a36d9d2b-1825x1369.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
       "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
       "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -459,14 +491,6 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M45MNAH6T9X0V6SRTWP10EC6/bitcoin-lazer-eyes-and-bull-run-graph-6.jpg"
     },
     {
-      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
-      "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-23T09:00:17+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAGZK0BCC3GCVVZ2WZE50ZB1/hi-china-mining-ban-1.jpg"
-    },
-    {
       "title": "Personal Income and Outlays, November 2026",
       "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
       "source": "Bureau of Economic Analysis",
@@ -499,14 +523,6 @@
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2305894110-scaled.jpg"
     },
     {
-      "title": "Governments take services offline as AI hackers threaten Christmas",
-      "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-23T04:07:23+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1H2YME5WK16MEE643RQSSVQ/layoffs-fired-human-resource-hr-leaving-quit-closing-breaking-news-3.jpg"
-    },
-    {
       "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
       "source": "The Block",
@@ -521,22 +537,6 @@
       "region": "Crypto",
       "date": "2026-12-22T16:23:32+00:00",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2290505696-scaled.jpg"
-    },
-    {
-      "title": "Circle backs Variational with $300 million as Omni moves to Arc",
-      "url": "https://www.theblock.co/news/business/2026-12-22-circle-backs-variational-with-300-million-as-omni-moves-to-arc-456579",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-22T15:07:29+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211650203-scaled.jpg"
-    },
-    {
-      "title": "BitGo shares jump 8% after court orders Galaxy Digital to pay $100 million over failed merger",
-      "url": "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-22T07:43:19+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2277625166-scaled.jpg"
     },
     {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
