@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-27T12:28:06.524248+00:00",
+  "updated": "2026-12-27T21:13:31.055479+00:00",
   "count": 152,
   "articles": [
+    {
+      "title": "How to talk to journalists: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-27T19:30:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/eb8dcd6a8ff7a00d092a7e659c13193ec9cd42ea-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "url": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-27T18:59:19+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-965243508-scaled.jpg"
+    },
+    {
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-27T18:00:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png"
+    },
+    {
+      "title": "The West is building walls. Build your plan B first",
+      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-27T14:00:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg"
+    },
     {
       "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
       "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -347,14 +379,6 @@
       "image": "https://cdn.sanity.io/images/s3y3vcno/production/04bd262c15a7f9468d2407f6273e9ab7939a84ba-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
-      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
-      "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-24T06:12:18+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/b040196030a3332c5f6afd2f860ef7c3b7be01b4-3508x2480.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
       "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
       "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -483,22 +507,6 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH8YFKQQPS3K33E9T54K2P2/hand-coin-laptop-hack-crypto.jpg"
     },
     {
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-23T11:00:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9ZCJXJZ4SC8WRHWW4S0X9SH/christmas-dinner-questions-family.png"
-    },
-    {
-      "title": "French working group wants Paris to become a tokenized stock hub by 2030",
-      "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-23T10:44:56+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAH3WVRMCGPMA6JBS4AXJJDK/hi-france-is-taking-steps-towards-a-cbdc-pushing-for-an-eu-token2.jpg"
-    },
-    {
       "title": "Personal Income and Outlays, November 2026",
       "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
       "source": "Bureau of Economic Analysis",
@@ -529,14 +537,6 @@
       "region": "Crypto",
       "date": "2026-12-23T06:00:00+00:00",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2305894110-scaled.jpg"
-    },
-    {
-      "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-      "url": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-22T21:25:07+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-902257358-scaled.jpg"
     },
     {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
