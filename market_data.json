@@ -1,110 +1,110 @@
 {
-  "updated": "2026-12-27T21:13:33.256187+00:00",
+  "updated": "2026-12-28T15:16:57.357002+00:00",
   "source": "Yahoo Finance",
   "markets": {
     "bitcoin": {
-      "value": 49792.02,
-      "previous_close": 49297.465,
-      "change": 494.555,
-      "change_percent": 1.0,
+      "value": 48479.68,
+      "previous_close": 49241.266,
+      "change": -761.586,
+      "change_percent": -1.55,
       "status": "ok",
       "symbol": "BTC-USD"
     },
     "ethereum": {
-      "value": 1589.66,
-      "previous_close": 1578.0779,
-      "change": 11.5821,
-      "change_percent": 0.73,
+      "value": 1537.68,
+      "previous_close": 1577.6466,
+      "change": -39.9666,
+      "change_percent": -2.53,
       "status": "ok",
       "symbol": "ETH-USD"
     },
     "solana": {
-      "value": 60.45,
-      "previous_close": 59.9265,
-      "change": 0.5235,
-      "change_percent": 0.87,
+      "value": 58.89,
+      "previous_close": 59.747,
+      "change": -0.857,
+      "change_percent": -1.43,
       "status": "ok",
       "symbol": "SOL-USD"
     },
     "chainlink": {
-      "value": 7.839,
-      "previous_close": 7.815,
-      "change": 0.024,
-      "change_percent": 0.31,
+      "value": 7.469,
+      "previous_close": 7.6991,
+      "change": -0.2301,
+      "change_percent": -2.99,
       "status": "ok",
       "symbol": "LINK-USD"
     },
     "bittensor": {
-      "value": 185.35,
-      "previous_close": 185.456,
-      "change": -0.106,
-      "change_percent": -0.06,
+      "value": 175.96,
+      "previous_close": 181.6906,
+      "change": -5.7306,
+      "change_percent": -3.15,
       "status": "ok",
       "symbol": "TAO22974-USD"
     },
     "sp500": {
-      "value": 7430.93,
-      "previous_close": 7378.44,
-      "change": 52.49,
-      "change_percent": 0.71,
+      "value": 7406.38,
+      "previous_close": 7430.93,
+      "change": -24.55,
+      "change_percent": -0.33,
       "status": "ok",
       "symbol": "^GSPC"
     },
     "nasdaq": {
-      "value": 25187.15,
-      "previous_close": 25029.0,
-      "change": 158.15,
-      "change_percent": 0.63,
+      "value": 25038.055,
+      "previous_close": 25187.15,
+      "change": -149.095,
+      "change_percent": -0.59,
       "status": "ok",
       "symbol": "^IXIC"
     },
     "cac40": {
-      "value": 8382.2,
-      "previous_close": 8355.68,
-      "change": 26.52,
-      "change_percent": 0.32,
+      "value": 8394.35,
+      "previous_close": 8382.2,
+      "change": 12.15,
+      "change_percent": 0.14,
       "status": "ok",
       "symbol": "^FCHI"
     },
     "gold": {
-      "value": 3651.5,
+      "value": 3605.2,
       "previous_close": 3646.7,
-      "change": 4.8,
-      "change_percent": 0.13,
+      "change": -41.5,
+      "change_percent": -1.14,
       "status": "ok",
       "symbol": "GC=F"
     },
     "silver": {
-      "value": 42.81,
+      "value": 41.93,
       "previous_close": 42.753,
-      "change": 0.057,
-      "change_percent": 0.13,
+      "change": -0.823,
+      "change_percent": -1.93,
       "status": "ok",
       "symbol": "SI=F"
     },
     "oil": {
-      "value": 80.63,
+      "value": 80.1,
       "previous_close": 80.93,
-      "change": -0.3,
-      "change_percent": -0.37,
+      "change": -0.83,
+      "change_percent": -1.03,
       "status": "ok",
       "symbol": "CL=F"
     },
     "eurusd": {
-      "value": 1.0696,
-      "previous_close": 1.07,
-      "change": -0.0004,
-      "change_percent": -0.04,
+      "value": 1.0673,
+      "previous_close": 1.0704,
+      "change": -0.0031,
+      "change_percent": -0.29,
       "status": "ok",
       "symbol": "EURUSD=X"
     }
   },
   "crypto_global": {
-    "total_market_cap_usd": 1799978383259.6,
-    "btc_dominance": 55.48,
-    "total_volume_24h_usd": 35089825769.77,
-    "change_percent_24h": -2.43,
-    "fear_greed_value": 16,
+    "total_market_cap_usd": 1789764706963.11,
+    "btc_dominance": 54.38,
+    "total_volume_24h_usd": 52475716976.03,
+    "change_percent_24h": -3.54,
+    "fear_greed_value": 13,
     "fear_greed_classification": "Extreme Fear"
   }
 }
