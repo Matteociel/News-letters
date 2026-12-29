@@ -1,7 +1,159 @@
 {
-  "updated": "2026-12-29T00:50:41.279801+00:00",
+  "updated": "2026-12-29T14:21:34.995803+00:00",
   "count": 152,
   "articles": [
+    {
+      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "url": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-29T13:46:45+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22VM784R14VGQAGK2E33BPY/hi-metaplanet-vs-strategy-key-differences-in-their-approach-to-bitcoin-holdings-2.jpg"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-29T13:28:28+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+      "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-29T12:58:52+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/54bd04de039305784bf732dce245207bcc75ba21-7008x3942.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+      "url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-29T12:51:46+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M597BM0AMWQ1YPAXSBBRRVZN/south-korea-1.jpg"
+    },
+    {
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "url": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-29T12:11:54+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0QD8Y76ZGEHG2B3JMF8A4M/coins-damba-waterfall-kazakhstan-1.jpg"
+    },
+    {
+      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+      "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-29T11:15:28+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/1c081e1c554cfde826197571421680e4d4d004ad-2688x1512.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+      "url": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-29T11:00:20+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0NHRRS8H1C1MQMN372S87A/article-covers-245599-bitcoin-bear-market-almost-over-btc-price-metric-outpaces-2022-bottom-960x640.webp"
+    },
+    {
+      "title": "Crypto’s biggest market winners and losers of 2026",
+      "url": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-29T11:00:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JF8CDKRW7NHR08C7HVYBBC/hi-5-market-patterns-that-repeat-every-december.jpg"
+    },
+    {
+      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "url": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-29T10:35:56+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0GWVB92B03YMAK699BZYW6/putin2-1.jpg"
+    },
+    {
+      "title": "Lido plans January governance vote for post-quantum staking transition",
+      "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-29T09:42:18+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0E6Y5N8PN4VBTQF2CDPZ8C/hi-without-quantum-security-our-blockchain-future-is-uncertain2.jpg"
+    },
+    {
+      "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
+      "url": "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-29T09:17:57+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/julius-drost-kuXu5N2saNk-unsplash-scaled.jpg"
+    },
+    {
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "url": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-29T08:29:09+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB0AQE1Q3M3CHEP2VRQQW2RC/canada-skating-hokey-ice-winter-playing-bitcoin.jpg"
+    },
+    {
+      "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+      "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-29T08:12:31+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/daniel-bernard-RbaGeW_LbGs-unsplash-scaled-e1798530711345.jpg"
+    },
+    {
+      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+      "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-29T07:05:23+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/1f4c5c042799ae20143e2bef1bb07e3ec3f04c1f-950x534.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+      "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-29T06:55:28+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/c216d8f0df4809d0060f810fa2fb60fa2a5d91cb-2066x1488.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-29T05:10:02+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/070c601dfa986ca95ac6b90e4638d2e0760a6ad4-1496x846.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+      "url": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-29T04:57:30+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZW7N810KRJGYK09T6W6J2Y/hi-coinbase-hack.jpg"
+    },
+    {
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-29T04:52:00+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/54946ad2d6ad14a79c141bb3f84a2e8730394705-1280x853.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+      "url": "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-29T04:36:52+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1368575092-scaled.jpg"
+    },
     {
       "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
       "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -9,14 +161,6 @@
       "region": "Crypto",
       "date": "2026-12-29T00:20:45+00:00",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZG9ZX4ABK8MG5KYEXJBMH6/hi-japan-what-is-aave.jpg"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-28T21:59:07+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
       "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
@@ -307,22 +451,6 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFA4S1THJ0NSMBZXA483SZP/screen-glow-removed.png"
     },
     {
-      "title": "The West is building walls. Build your plan B first",
-      "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-27T14:00:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF4J1GG44126ZY74QA6SK8H/hi-global-standards-intergovernmental-groups-overview-of-different-bodies-bitcoin.jpg"
-    },
-    {
-      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-      "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-27T12:00:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9Z9RBKX779M9EB4DXS5R6Y6/christmas-winter-capitol.png"
-    },
-    {
       "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
       "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
       "source": "The Block",
@@ -347,54 +475,6 @@
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2261262425-scaled.jpg"
     },
     {
-      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
-      "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-26T18:00:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg"
-    },
-    {
-      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-26T17:30:00+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/f9d653d13073af7f54dbda2d28f8635c886337f7-1912x1075.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-      "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-26T12:30:00+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/422bf0c58d3c5d984b8ee7f8a379b85250db7bc2-6016x4016.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-      "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-26T12:00:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SKDJ4YAA5MNDKWXP9GR3H2/222222222.png"
-    },
-    {
-      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-26T02:00:00+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/45bd70524d61b09f3e29c0a4638fa8c78bc20f99-2400x1600.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-25T21:50:46+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg"
-    },
-    {
       "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
       "url": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
       "source": "The Block",
@@ -403,68 +483,12 @@
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2306838520-scaled-e1795776928117.jpg"
     },
     {
-      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
-      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-25T18:00:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACY27H3SVWGH3JYRKSZPH8H/hi-true-or-false-91-of-surveys-about-bitcoin-and-crypto-are-totally-wrong.jpg"
-    },
-    {
-      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-      "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-25T17:00:00+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/69a45ca3450eacf937b0396c813a54e06d003bb1-556x312.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-25T16:04:58+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp"
-    },
-    {
       "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765",
       "source": "The Block",
       "region": "Crypto",
       "date": "2026-12-25T15:01:03+00:00",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1239809387-scaled.jpg"
-    },
-    {
-      "title": "It’s time to update the store-of-value definition in the age of AI and hacking",
-      "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-25T15:00:00+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/bc65ca1d208b82fa90937e6e870123016585781c-4672x3096.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
-      "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-25T14:24:30+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/95065965bd9d8b2fdbe8c67714967407854d20e5-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
-      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
-      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-25T13:31:41+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png"
-    },
-    {
-      "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-25T09:42:25+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png"
     },
     {
       "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
@@ -489,30 +513,6 @@
       "region": "Crypto",
       "date": "2026-12-24T17:01:02+00:00",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2171382762-scaled.jpg"
-    },
-    {
-      "title": "One Token Is a Third of Tokenized Commodities",
-      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-24T17:00:00+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Energy-token-cover-lightning-bolt-over-oil-drums.jpg"
-    },
-    {
-      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
-      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-24T14:01:02+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-ow-rGjlqJkM-unsplash-scaled.jpg"
-    },
-    {
-      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
-      "url": "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-24T08:25:11+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/jezael-melgoza-alY6_OpdwRQ-unsplash-scaled-e1798100143244.jpg"
     },
     {
       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
