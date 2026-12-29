@@ -1,7 +1,87 @@
 {
-  "updated": "2026-12-28T15:16:54.919972+00:00",
+  "updated": "2026-12-29T00:50:41.279801+00:00",
   "count": 152,
   "articles": [
+    {
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-29T00:20:45+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZG9ZX4ABK8MG5KYEXJBMH6/hi-japan-what-is-aave.jpg"
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-28T21:59:07+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
+    },
+    {
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-28T21:14:45+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZ5JS0HKNFAFYF7ZADZPX2N/hi-can-ai-bots-verify-you.png"
+    },
+    {
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-28T20:56:12+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYWHE22WNJVN0S6GN42NTBY/ghost-covering-wall-hole.png"
+    },
+    {
+      "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2026-12-28T20:34:24+00:00",
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/4eba9c34ce7d85df8110b2eec67922156b004e9d-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+    },
+    {
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-28T19:40:06+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYT8C4ASC5KQ3KTSCXH0D6K/hi-grayscale-has-shut-down-reaction.png"
+    },
+    {
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-28T19:17:10+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg"
+    },
+    {
+      "title": "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
+      "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-28T18:45:16+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-1127024172-594x594-1.jpg"
+    },
+    {
+      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2026-12-28T16:43:29+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp"
+    },
+    {
+      "title": "Strategy skips bitcoin purchases, spends $243 million on STRC buyback as Strive adds 94 BTC",
+      "url": "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2026-12-28T15:58:28+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1321733343.jpg"
+    },
     {
       "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
       "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -17,14 +97,6 @@
       "region": "Crypto",
       "date": "2026-12-28T13:48:41+00:00",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYAYQFSH80C5XR59W3SZC4Y/hi-why-vietnam-is-one-of-the-most-crypto-friendly-countries-in-the-world.jpg"
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-28T13:30:05+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg"
     },
     {
       "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
@@ -128,7 +200,7 @@
       "source": "CoinDesk",
       "region": "Crypto",
       "date": "2026-12-28T07:54:30+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/110e8e8ab96b129ba58ae7b3f09d1f8362e72fb1-1920x1201.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
+      "image": "https://cdn.sanity.io/images/s3y3vcno/production/bdc3e99d8e18ce0244ef24e5c52d4f58eb05f3cc-5242x3496.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
     },
     {
       "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
@@ -387,28 +459,12 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPMW810E87ATTZJXF30J2Y0/afa89c28-d78f-4b02-a8bd-21a62952a294.png"
     },
     {
-      "title": "The SEC is breaking down the barriers between Wall Street and crypto",
-      "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-25T13:00:00+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/333db2ac6429c13170ebdacdfd4cae413b017a08-4922x2769.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
       "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
       "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "region": "Crypto",
       "date": "2026-12-25T09:42:25+00:00",
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAPAA979FFFW9B58N706H5HV/christmas-themed-bitcoin-50k.png"
-    },
-    {
-      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-25T08:44:07+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAP3Z9W7FS7T4A4FZFNJ764M/analysis-analytic-xmas-tree-present-happy-new-year.jpg"
     },
     {
       "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
@@ -419,36 +475,12 @@
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1919361199-scaled.jpg"
     },
     {
-      "title": "6 of the biggest crypto security questions this year",
-      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-25T01:49:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W0QDTN1QHQPDM9HFNBKK8T/hi-quadrigacx-ceo-died-what-next.jpg"
-    },
-    {
       "title": "The year in data: 5 charts that show how crypto changed in 2026",
       "url": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
       "source": "The Block",
       "region": "Crypto",
       "date": "2026-12-24T20:01:02+00:00",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/11/vitaly-gariev-pRm8hUDlQIs-unsplash-scaled.jpg"
-    },
-    {
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-24T18:00:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg"
-    },
-    {
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-24T17:31:54+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg"
     },
     {
       "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
@@ -467,28 +499,12 @@
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/Energy-token-cover-lightning-bolt-over-oil-drums.jpg"
     },
     {
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-24T16:26:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAMDNQYCWT459JS6SWVFKV2A/hi-can-bitcoins-hard-cap-of-21-million-be-changed-1.jpg"
-    },
-    {
       "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
       "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
       "source": "The Block",
       "region": "Crypto",
       "date": "2026-12-24T14:01:02+00:00",
       "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/kanchanara-ow-rGjlqJkM-unsplash-scaled.jpg"
-    },
-    {
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-24T12:24:16+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4AKW3XPT7HT038RPJCR9B5F/digital-bank-russia.jpg"
     },
     {
       "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
@@ -505,22 +521,6 @@
       "region": "Europe",
       "date": "2026-12-24T08:00:00+01:00",
       "image": "https://www.ecb.europa.eu/press/inter/shared/img/socialmedia/social-default.jpg?58a9573de993c82d3c9e0b84d422b52a"
-    },
-    {
-      "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
-      "url": "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-23T23:31:02+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2211501550-scaled.jpg"
-    },
-    {
-      "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
-      "url": "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-23T21:12:47+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2183389436-scaled.jpg"
     },
     {
       "title": "Personal Income and Outlays, November 2026",
