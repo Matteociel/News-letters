@@ -1,44 +1,44 @@
 {
-  "updated": "2027-01-01T14:17:58.568964+00:00",
+  "updated": "2027-01-01T22:30:38.880903+00:00",
   "source": "Yahoo Finance",
   "markets": {
     "bitcoin": {
-      "value": 49312.0,
+      "value": 47732.05,
       "previous_close": 49322.438,
-      "change": -10.438,
-      "change_percent": -0.02,
+      "change": -1590.388,
+      "change_percent": -3.22,
       "status": "ok",
       "symbol": "BTC-USD"
     },
     "ethereum": {
-      "value": 1615.62,
+      "value": 1569.85,
       "previous_close": 1597.6152,
-      "change": 18.0048,
-      "change_percent": 1.13,
+      "change": -27.7652,
+      "change_percent": -1.74,
       "status": "ok",
       "symbol": "ETH-USD"
     },
     "solana": {
-      "value": 60.94,
+      "value": 59.29,
       "previous_close": 59.7591,
-      "change": 1.1809,
-      "change_percent": 1.98,
+      "change": -0.4691,
+      "change_percent": -0.79,
       "status": "ok",
       "symbol": "SOL-USD"
     },
     "chainlink": {
-      "value": 7.556,
+      "value": 7.312,
       "previous_close": 7.4001,
-      "change": 0.1559,
-      "change_percent": 2.11,
+      "change": -0.0881,
+      "change_percent": -1.19,
       "status": "ok",
       "symbol": "LINK-USD"
     },
     "bittensor": {
-      "value": 153.25,
+      "value": 145.05,
       "previous_close": 156.1131,
-      "change": -2.8631,
-      "change_percent": -1.83,
+      "change": -11.0631,
+      "change_percent": -7.09,
       "status": "ok",
       "symbol": "TAO22974-USD"
     },
@@ -91,19 +91,19 @@
       "symbol": "CL=F"
     },
     "eurusd": {
-      "value": 1.0552,
+      "value": 1.0544,
       "previous_close": 1.054,
-      "change": 0.0012,
-      "change_percent": 0.11,
+      "change": 0.0004,
+      "change_percent": 0.04,
       "status": "ok",
       "symbol": "EURUSD=X"
     }
   },
   "crypto_global": {
-    "total_market_cap_usd": 1829635860560.59,
-    "btc_dominance": 54.32,
-    "total_volume_24h_usd": 49694670162.8,
-    "change_percent_24h": -4.66,
+    "total_market_cap_usd": 1784617902962.57,
+    "btc_dominance": 53.83,
+    "total_volume_24h_usd": 41718636582.99,
+    "change_percent_24h": -4.63,
     "fear_greed_value": 19,
     "fear_greed_classification": "Extreme Fear"
   }
