@@ -1,7 +1,39 @@
 {
-  "updated": "2027-01-01T22:30:37.099136+00:00",
+  "updated": "2027-01-02T12:52:07.768537+00:00",
   "count": 153,
   "articles": [
+    {
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "url": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2027-01-02T08:51:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MBASDKNSVDZDKGWG38X0KPKV/hi-top-hacks-list.jpg"
+    },
+    {
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "url": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "region": "Crypto",
+      "date": "2027-01-02T07:31:00+00:00",
+      "image": "https://s3-images.ctmedia.io/media/article-covers/2027/01/01MBAMH0WCNZG8HX3ASX1XVC4N/hi-china-own-ai1.jpg"
+    },
+    {
+      "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
+      "url": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran",
+      "source": "CoinDesk",
+      "region": "Crypto",
+      "date": "2027-01-02T02:25:08+00:00",
+      "image": null
+    },
+    {
+      "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+      "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+      "source": "The Block",
+      "region": "Crypto",
+      "date": "2027-01-01T23:01:02+00:00",
+      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sean-marsh-HveD5Ya0yPY-unsplash-scaled-e1797596692299.jpg"
+    },
     {
       "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
       "url": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
@@ -499,44 +531,12 @@
       "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3461CMEVSTBMGN1E972Z4G/who-is-satoshi-again-1.jpg"
     },
     {
-      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-30T11:00:00+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA4H0XP6WNKC7QCQ47ZA6YT3/hi-3-trends-that-will-make-crypto-mainstream.jpg"
-    },
-    {
-      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays in play",
-      "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "region": "Crypto",
-      "date": "2026-12-30T10:25:56+00:00",
-      "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3611FX57EQS4HC6XHD69ZK/hi-bitcoin-could-be-the-next-big-inflation-hedge-960x640.webp"
-    },
-    {
-      "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
-      "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
-      "source": "CoinDesk",
-      "region": "Crypto",
-      "date": "2026-12-30T10:15:47+00:00",
-      "image": "https://cdn.sanity.io/images/s3y3vcno/production/d942a1634dad0f09e3b8e09b5f0184eaa796bc57-4240x2385.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip"
-    },
-    {
       "title": "Major Economic Indicators Latest Numbers",
       "url": "https://www.bls.gov/bls/",
       "source": "Bureau of Labor Statistics",
       "region": "États-Unis",
       "date": "2026-12-30T10:02:04-05:00",
       "image": null
-    },
-    {
-      "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
-      "url": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
-      "source": "The Block",
-      "region": "Crypto",
-      "date": "2026-12-30T09:01:02+00:00",
-      "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/wesley-tingey-iR-Han1OJ7c-unsplash-scaled-e1796987113636.jpg"
     },
     {
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
